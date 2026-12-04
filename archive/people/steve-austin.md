@@ -119,6 +119,13 @@ Volcado: [`../../notebook/2026-11-27-s02-wwf-smackdown-2002-01-10.md`](../../not
 
 Volcado: [`../../notebook/2026-11-27-s03-wwf-raw-2002-01-14.md`](../../notebook/2026-11-27-s03-wwf-raw-2002-01-14.md)
 
+
+### Sesión 2026-12-04 s01 — WWF Royal Rumble 2002
+
+- WWF Royal Rumble 2002, 20/1/2002 (PPV), 00:56:45 — [Stephanie McMahon: promo que mejora al insultar a Austin y su novia; aparece Austin](../segments/2002-01-20-stephanie-promo-insulta-a-austin-y-su-novia-wwf-royal-rumble-2002.md) — **WE+**.
+
+Volcado: [`../../notebook/2026-12-04-s01-wwf-royal-rumble-2002-parte-1.md`](../../notebook/2026-12-04-s01-wwf-royal-rumble-2002-parte-1.md)
+
 ## Pendientes
 
 - [ ] **WrestleMania XIII Submission Match 1997 vs Bret** —

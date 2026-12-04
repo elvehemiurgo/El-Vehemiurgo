@@ -88,6 +88,13 @@ Volcado: [`../../notebook/2026-11-27-s01-wwf-raw-2002-01-07.md`](../../notebook/
 
 Volcado: [`../../notebook/2026-11-27-s03-wwf-raw-2002-01-14.md`](../../notebook/2026-11-27-s03-wwf-raw-2002-01-14.md)
 
+
+### Sesión 2026-12-04 s01 — WWF Royal Rumble 2002
+
+- WWF Royal Rumble 2002, 20/1/2002 (PPV), 00:25:48 — [Trish Stratus (c) vs Jazz — WWF Women's Championship (Jacqueline, árbitro especial)](../matches/2002-01-20-jazz-vs-trish-stratus-womens-title-wwf-royal-rumble-2002.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-04-s01-wwf-royal-rumble-2002-parte-1.md`](../../notebook/2026-12-04-s01-wwf-royal-rumble-2002-parte-1.md)
+
 ## Pendientes
 
 - [ ] Unforgiven 2006 retiro vs Lita Toronto — pieza editorial

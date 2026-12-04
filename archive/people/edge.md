@@ -279,6 +279,14 @@ Volcado: [`../../notebook/2026-11-27-s02-wwf-smackdown-2002-01-10.md`](../../not
 
 Volcado: [`../../notebook/2026-11-27-s03-wwf-raw-2002-01-14.md`](../../notebook/2026-11-27-s03-wwf-raw-2002-01-14.md)
 
+
+### Sesión 2026-12-04 s01 — WWF Royal Rumble 2002
+
+- WWF Royal Rumble 2002, 20/1/2002 (PPV), 00:11:03 — [Promo de Edge, con la manopla de Regal](../segments/2002-01-20-promo-de-edge-con-la-manopla-de-regal-wwf-royal-rumble-2002.md) — **WE**.
+- WWF Royal Rumble 2002, 20/1/2002 (PPV), 00:11:58 — [William Regal vs Edge (c) — WWF Intercontinental Championship](../matches/2002-01-20-william-regal-vs-edge-intercontinental-wwf-royal-rumble-2002.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-04-s01-wwf-royal-rumble-2002-parte-1.md`](../../notebook/2026-12-04-s01-wwf-royal-rumble-2002-parte-1.md)
+
 ## Pendientes
 
 - [ ] Edge MITB cash-in New Year's Revolution 2006 — pieza

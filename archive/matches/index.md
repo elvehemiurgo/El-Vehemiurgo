@@ -958,6 +958,11 @@ con cada cambio de estado.
 | 2002-08-25 | Rey Mysterio vs Kurt Angle | WWE / SummerSlam 2002 | — | — | en-investigacion | 1 | [→](2002-08-25-rey-mysterio-vs-kurt-angle-wwe-summerslam.md) |
 | 2002-07-25 | Christian & Lance Storm vs The Rock & Hulk Hogan | WWE / SmackDown | — | — | en-investigacion | 1 | [→](2002-07-25-christian-lance-storm-vs-rock-hogan-wwe-smackdown.md) |
 | 2002-03-02 | Eddie Guerrero vs CM Punk | IWA Mid-South / Morris Mayhem | — | — | en-investigacion | 1 | [→](2002-03-02-eddie-guerrero-vs-cm-punk-iwa-mid-south.md) |
+| 2002-01-20 | Chris Jericho (c) vs The Rock — Undisputed WWF Championship | WWF / Royal Rumble 2002 | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2002-01-20-chris-jericho-vs-the-rock-undisputed-championship-wwf-royal-rumble-2002.md) |
+| 2002-01-20 | Trish Stratus (c) vs Jazz — WWF Women's Championship (Jacqueline, árbitro especial) | WWF / Royal Rumble 2002 | WE | — | en-investigacion | 1 | [→](2002-01-20-jazz-vs-trish-stratus-womens-title-wwf-royal-rumble-2002.md) |
+| 2002-01-20 | Ric Flair vs Vince McMahon — street fight | WWF / Royal Rumble 2002 | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2002-01-20-ric-flair-vs-vince-mcmahon-street-fight-wwf-royal-rumble-2002.md) |
+| 2002-01-20 | Tazz & Spike Dudley (c) vs The Dudley Boyz (Bubba Ray & D-Von, con Stacy Keibler) — WWF World Tag Team Championship | WWF / Royal Rumble 2002 | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2002-01-20-tazz-y-spike-dudley-vs-dudley-boyz-royal-rumble-wwf-royal-rumble-2002.md) |
+| 2002-01-20 | William Regal vs Edge (c) — WWF Intercontinental Championship | WWF / Royal Rumble 2002 | PW·FS·WE | ICC | en-investigacion | 1 | [→](2002-01-20-william-regal-vs-edge-intercontinental-wwf-royal-rumble-2002.md) |
 | 2002-01-14 | Billy & Chuck vs The Hurricane & Tajiri | WWF / Raw | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2002-01-14-billy-y-chuck-vs-the-hurricane-y-tajiri-wwf-raw.md) |
 | 2002-01-14 | Booker T vs Big Show | WWF / Raw | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2002-01-14-booker-t-vs-big-show-wwf-raw.md) |
 | 2002-01-14 | Bubba Ray Dudley (con D-Von y Stacy Keibler) vs Spike Dudley (con Tazz) | WWF / Raw | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2002-01-14-bubba-ray-dudley-vs-spike-dudley-wwf-raw.md) |

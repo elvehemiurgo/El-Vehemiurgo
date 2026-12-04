@@ -886,6 +886,11 @@ cada alta y con cada cambio de estado.
 | 2005-11-19 | Jeff Jarrett, promo como top heel | TNA / iMPACT! | promo | — | — | en-investigacion | 1 | [→](2005-11-19-jeff-jarrett-promo-top-heel-tna-impact.md) |
 | 2005-11-19 | Team 3D ataca a AMW tras la lucha: la tabla pintada con "3D" | TNA / iMPACT! | post-match / ataque | WE+ | — | en-investigacion | 1 | [→](2005-11-19-team-3d-ataque-post-match-amw-tables-tna-impact.md) |
 | 2005-11-19 | Video package sobre el debut de Christian Cage en Genesis | TNA / iMPACT! | video package | WE+ | — | en-investigacion | 1 | [→](2005-11-19-video-package-debut-christian-cage-genesis-tna-impact.md) |
+| 2002-01-20 | Intro del Royal Rumble 2002 | WWF / Royal Rumble 2002 | intro | WE+ | — | en-investigacion | 1 | [→](2002-01-20-intro-del-royal-rumble-2002-wwf-royal-rumble-2002.md) |
+| 2002-01-20 | Promo de Edge, con la manopla de Regal | WWF / Royal Rumble 2002 | promo | WE | — | en-investigacion | 1 | [→](2002-01-20-promo-de-edge-con-la-manopla-de-regal-wwf-royal-rumble-2002.md) |
+| 2002-01-20 | Promo post-match de William Regal | WWF / Royal Rumble 2002 | promo | WE | — | en-investigacion | 1 | [→](2002-01-20-promo-post-match-de-regal-wwf-royal-rumble-2002.md) |
+| 2002-01-20 | Promo video de Flair vs McMahon | WWF / Royal Rumble 2002 | video package | WE+ | — | en-investigacion | 1 | [→](2002-01-20-promo-video-flair-vs-mcmahon-wwf-royal-rumble-2002.md) |
+| 2002-01-20 | Stephanie McMahon: promo que mejora al insultar a Austin y su novia; aparece Austin | WWF / Royal Rumble 2002 | promo / segmento | WE+ | — | en-investigacion | 1 | [→](2002-01-20-stephanie-promo-insulta-a-austin-y-su-novia-wwf-royal-rumble-2002.md) |
 | 2002-01-14 | Booker T con tiempo en TV, ahora con APA y Big Show | WWF / Raw | segmento | — | — | en-investigacion | 1 | [→](2002-01-14-booker-t-con-tiempo-en-tv-ahora-con-apa-wwf-raw.md) |
 | 2002-01-14 | Christian con más tiempo en el micrófono, cargando con Lance | WWF / Raw | promo | WE+ | — | en-investigacion | 1 | [→](2002-01-14-christian-con-mas-tiempo-en-el-microfono-cargando-con-lance-wwf-raw.md) |
 | 2002-01-14 | Chris Jericho interrumpe a Flair; Vince McMahon embosca a Flair | WWF / Raw | segmento | WE+ | — | en-investigacion | 1 | [→](2002-01-14-jericho-interrumpe-a-flair-wwf-raw.md) |
