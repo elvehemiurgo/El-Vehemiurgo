@@ -178,6 +178,20 @@ Volcado: [`../../notebook/2026-11-03-s01-tna-impact-septiembre-octubre-bound-for
 
 Volcado: [`../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md`](../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md)
 
+
+### Sesión 2026-12-10 s01 — TNA iMPACT! 12/11/2026
+
+- TNA Thursday Night iMPACT! (AMC), 12/11/2026 (go-home de Destination X), 00:24:00 — [Jason Hotch, ahora x2 campeón: nuevos retadores y AJ Francis](../segments/2026-11-12-jason-hotch-x2-campeon-nuevos-retadores-tna-impact.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-10-s01-tna-impact-2026-11-12.md`](../../notebook/2026-12-10-s01-tna-impact-2026-11-12.md)
+
+
+### Sesión 2026-12-10 s02 — TNA Destination X 2026
+
+- TNA Destination X 2026, 15/11/2026 (PPV), 01:43:22 — [Joe Alonzo vs John Skyler vs KC Navarro vs Cedric Alexander vs AJ Francis vs TJP — Ultimate X por una oportunidad al X Division](../matches/2026-11-15-ultimate-x-joe-alonzo-skylar-kc-navarro-cedric-aj-francis-tjp-tna-destination-x-2026.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-10-s02-tna-destination-x-2026.md`](../../notebook/2026-12-10-s02-tna-destination-x-2026.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real confirmado + fecha exacta de nacimiento.

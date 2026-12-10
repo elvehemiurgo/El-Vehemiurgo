@@ -111,6 +111,27 @@ Volcado: [`../../notebook/2026-11-03-s01-tna-impact-septiembre-octubre-bound-for
 
 Volcado: [`../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md`](../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md)
 
+
+### Sesión 2026-12-10 s01 — TNA iMPACT! 12/11/2026
+
+- TNA Thursday Night iMPACT! (AMC), 12/11/2026 (go-home de Destination X), 00:19:31 — [APEX (Shayna Baszler & Zoey Serrano) vs The King Bees — squash](../matches/2026-11-12-apex-squash-vs-the-king-bees-tna-impact.md) — **WE+**.
+
+Volcado: [`../../notebook/2026-12-10-s01-tna-impact-2026-11-12.md`](../../notebook/2026-12-10-s01-tna-impact-2026-11-12.md)
+
+
+### Sesión 2026-12-10 s03 — TNA iMPACT! 19/11/2026
+
+- TNA Thursday Night iMPACT! (AMC), 19/11/2026, 00:31:23 — [APEX (Shayna Baszler & Zoey Serrano) & Fire 'N Flava (Kiera Hogan & Tasha Steelz) vs Gabby Forza, Indi Hartwell & Shotzi Blackheart — handicap 4 contra 3 (Allie atacada backstage)](../matches/2026-11-19-apex-y-fire-n-flava-vs-forza-indi-y-shotzi-handicap-tna-impact.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-10-s03-tna-impact-2026-11-19.md`](../../notebook/2026-12-10-s03-tna-impact-2026-11-19.md)
+
+
+### Sesión 2026-12-10 s04 — TNA iMPACT! 3/12/2026
+
+- TNA Thursday Night iMPACT! (AMC), 3/12/2026 (dictado como 2/12), 00:04:20 — [Gabby Forza vs Zoey Serrano](../matches/2026-12-03-gabby-forza-vs-zoey-serrano-tna-impact.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-10-s04-tna-impact-2026-12-03.md`](../../notebook/2026-12-10-s04-tna-impact-2026-12-03.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real confirmado + fecha de nacimiento.

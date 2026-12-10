@@ -104,6 +104,13 @@ Volcado: [`../../notebook/2026-11-03-s01-tna-impact-septiembre-octubre-bound-for
 
 Volcado: [`../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md`](../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md)
 
+
+### Sesión 2026-12-10 s02 — TNA Destination X 2026
+
+- TNA Destination X 2026, 15/11/2026 (PPV), 00:51:11 — [World X Cup: Amir Jordan vs Jason Hotch vs Ricky Sosa vs Fabian Aichner vs Home Town Man](../matches/2026-11-15-super-x-cup-amir-jordan-hotch-sosa-aichner-home-town-man-tna-destination-x-2026.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-10-s02-tna-destination-x-2026.md`](../../notebook/2026-12-10-s02-tna-destination-x-2026.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real y trayectoria previa a TNA.

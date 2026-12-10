@@ -53,6 +53,20 @@ Volcado: [`../../notebook/2026-11-03-s01-tna-impact-septiembre-octubre-bound-for
 
 Volcado: [`../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md`](../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md)
 
+
+### Sesión 2026-12-10 s02 — TNA Destination X 2026
+
+- TNA Destination X 2026, 15/11/2026 (PPV), 01:43:22 — [Joe Alonzo vs John Skyler vs KC Navarro vs Cedric Alexander vs AJ Francis vs TJP — Ultimate X por una oportunidad al X Division](../matches/2026-11-15-ultimate-x-joe-alonzo-skylar-kc-navarro-cedric-aj-francis-tjp-tna-destination-x-2026.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-10-s02-tna-destination-x-2026.md`](../../notebook/2026-12-10-s02-tna-destination-x-2026.md)
+
+
+### Sesión 2026-12-10 s04 — TNA iMPACT! 3/12/2026
+
+- TNA Thursday Night iMPACT! (AMC), 3/12/2026 (dictado como 2/12), 00:51:17 — [Triple Threat Revolver — retador #1 al TNA World Championship](../matches/2026-12-03-triple-threat-revolver-numero-1-tna-world-title-tna-impact.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-10-s04-tna-impact-2026-12-03.md`](../../notebook/2026-12-10-s04-tna-impact-2026-12-03.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real y trayectoria previa.

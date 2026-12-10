@@ -185,6 +185,20 @@ Volcado: [`../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md`](../
 
 Volcado: [`../../notebook/2026-11-06-s03-tna-impact-051126.md`](../../notebook/2026-11-06-s03-tna-impact-051126.md)
 
+
+### Sesión 2026-12-10 s01 — TNA iMPACT! 12/11/2026
+
+- TNA Thursday Night iMPACT! (AMC), 12/11/2026 (go-home de Destination X), 01:04:40 — [Video package para Trey Miguel como face](../segments/2026-11-12-video-package-trey-miguel-como-face-tna-impact.md) — **WE+**.
+
+Volcado: [`../../notebook/2026-12-10-s01-tna-impact-2026-11-12.md`](../../notebook/2026-12-10-s01-tna-impact-2026-11-12.md)
+
+
+### Sesión 2026-12-10 s02 — TNA Destination X 2026
+
+- TNA Destination X 2026, 15/11/2026 (PPV), 02:08:28 — [Leon Slater (c) vs Trey Miguel — TNA World Championship](../matches/2026-11-15-leon-slater-vs-trey-miguel-tna-world-title-tna-destination-x-2026.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-10-s02-tna-destination-x-2026.md`](../../notebook/2026-12-10-s02-tna-destination-x-2026.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real + edad + ciudad de origen.

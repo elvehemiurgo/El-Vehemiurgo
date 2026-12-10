@@ -12,12 +12,25 @@ cada alta y con cada cambio de estado.
 
 | Fecha | Segmento | Empresa / Programa | Tipo | Clase | Corona | Estado | Veces | Archivo |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-03 | Fabian Aichner: promo backstage | TNA / iMPACT! | promo backstage | WE | — | en-investigacion | 1 | [→](2026-12-03-fabian-aichner-promo-backstage-tna-impact.md) |
+| 2026-12-03 | Heel turn de Aichner: ataca a Hotch tras el apretón de manos | TNA / iMPACT! | post-match / heel turn | WE | — | en-investigacion | 1 | [→](2026-12-03-heel-turn-de-aichner-ataca-a-hotch-post-match-tna-impact.md) |
+| 2026-12-03 | Segmento de la Elegance Brand: el reveal y el face turn de Heather | TNA / iMPACT! | segmento | — | — | en-investigacion | 1 | [→](2026-12-03-segmento-de-la-elegance-brand-reveal-heather-face-turn-tna-impact.md) |
+| 2026-11-19 | Segmento backstage de M by Elegance y Heather by Elegance | TNA / iMPACT! | segmento backstage | — | — | en-investigacion | 1 | [→](2026-11-19-m-y-heather-segmento-backstage-tna-impact.md) |
+| 2026-11-19 | Mustafa Ali, full gimmick: promo con la confianza renovada | TNA / iMPACT! | promo | WE+ | — | en-investigacion | 1 | [→](2026-11-19-mustafa-ali-full-gimmick-promo-amenaza-al-main-event-tna-impact.md) |
+| 2026-11-19 | The Dollhouse regresa: Hudson y Moore se quedan en TV; qué hacer con Taryn Terrell | TNA / iMPACT! | segmento | — | — | en-investigacion | 1 | [→](2026-11-19-the-dollhouse-regresa-hudson-moore-taryn-terrell-tna-impact.md) |
+| 2026-11-15 | Promo improvisada de Leon Slater: reto abierto | TNA / Destination X 2026 | promo | WE+ | — | en-investigacion | 1 | [→](2026-11-15-promo-improvisada-de-leon-slater-reto-abierto-tna-destination-x-2026.md) |
+| 2026-11-15 | Promo post-match: heels full gimmick | TNA / Destination X 2026 | promo post-match | WE | — | en-investigacion | 1 | [→](2026-11-15-promo-post-match-full-gimmick-mejor-que-indie-tna-destination-x-2026.md) |
 | 2026-11-14 | Reencuentro MCMG–Young Bucks; debutan los Kasper Brothers; FTR | AEW / Full Gear | segmento | WE | — | en-investigacion | 1 | [→](2026-11-14-mcmg-young-bucks-reencuentro-debut-kasper-brothers-ftr-aew-full-gear.md) |
 | 2026-11-14 | Promo video: Adam Copeland vs Kazuchika Okada | AEW / Full Gear | promo video | WE | — | en-investigacion | 1 | [→](2026-11-14-promo-video-adam-copeland-vs-okada-aew-full-gear.md) |
 | 2026-11-14 | Promo video: Mark Davis & Jake Doyle vs The Young Bucks | AEW / Full Gear | promo video | WE | — | en-investigacion | 1 | [→](2026-11-14-promo-video-davis-doyle-vs-young-bucks-aew-full-gear.md) |
 | 2026-11-14 | El regreso de MJF: ataca a Will Ospreay tras el main event | AEW / Full Gear | run-in / regreso | WE | — | en-investigacion | 1 | [→](2026-11-14-regreso-mjf-ataca-will-ospreay-post-main-event-aew-full-gear.md) |
 | 2026-11-14 | Video package: Death Riders vs The Cut | AEW / Full Gear | video package | WE | — | en-investigacion | 1 | [→](2026-11-14-video-package-death-riders-vs-the-cut-aew-full-gear.md) |
 | 2026-11-14 | Video package de entrada: Wrathlander | AEW / Full Gear | video package | WE | — | en-investigacion | 1 | [→](2026-11-14-video-package-entrada-wrathlander-aew-full-gear.md) |
+| 2026-11-12 | Jason Hotch, ahora x2 campeón: nuevos retadores y AJ Francis | TNA / iMPACT! | segmento | WE | — | en-investigacion | 1 | [→](2026-11-12-jason-hotch-x2-campeon-nuevos-retadores-tna-impact.md) |
+| 2026-11-12 | M by Elegance, full heel y en solitario: el cambio gradual de gimmick | TNA / iMPACT! | segmento | — | — | en-investigacion | 1 | [→](2026-11-12-m-by-elegance-full-heel-sola-gimmick-gradual-tna-impact.md) |
+| 2026-11-12 | Nic Nemeth, promo contra Santino Marella | TNA / iMPACT! | promo | — | — | en-investigacion | 1 | [→](2026-11-12-nic-nemeth-promo-contra-santino-tna-impact.md) |
+| 2026-11-12 | Promo de Leon Slater como face: listo para ser el campeón real | TNA / iMPACT! | promo | WE+ | — | en-investigacion | 1 | [→](2026-11-12-promo-de-leon-slater-como-face-listo-para-ser-campeon-tna-impact.md) |
+| 2026-11-12 | Video package para Trey Miguel como face | TNA / iMPACT! | video package | WE+ | — | en-investigacion | 1 | [→](2026-11-12-video-package-trey-miguel-como-face-tna-impact.md) |
 | 2026-11-11 | Adam Copeland, promo personal rumbo a Full Gear | AEW / Dynamite & Collision | promo | WE | — | en-investigacion | 1 | [→](2026-11-11-adam-copeland-promo-personal-aew-dynamite-collision.md) |
 | 2026-11-11 | Kyle Fletcher cara a cara con Will Ospreay antes de Full Gear | AEW / Dynamite & Collision | segmento in-ring | WE | — | en-investigacion | 1 | [→](2026-11-11-kyle-fletcher-cara-a-cara-will-ospreay-full-gear-aew-dynamite-collision.md) |
 | 2026-11-11 | Maya World y Hyan, promo backstage | AEW / Dynamite & Collision | promo backstage | WE | — | en-investigacion | 1 | [→](2026-11-11-maya-world-hyan-promo-backstage-aew-dynamite-collision.md) |

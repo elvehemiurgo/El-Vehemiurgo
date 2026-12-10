@@ -112,6 +112,13 @@ Volcado: [`../../notebook/2026-11-03-s01-tna-impact-septiembre-octubre-bound-for
 
 Volcado: [`../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md`](../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md)
 
+
+### Sesión 2026-12-10 s03 — TNA iMPACT! 19/11/2026
+
+- TNA Thursday Night iMPACT! (AMC), 19/11/2026, 00:51:29 — [The Dollhouse regresa: Hudson y Moore se quedan en TV; qué hacer con Taryn Terrell](../segments/2026-11-19-the-dollhouse-regresa-hudson-moore-taryn-terrell-tna-impact.md) — **sin clase**.
+
+Volcado: [`../../notebook/2026-12-10-s03-tna-impact-2026-11-19.md`](../../notebook/2026-12-10-s03-tna-impact-2026-11-19.md)
+
 ## Pendientes / huecos
 
 - [ ] **Identidad y datos básicos** — prioridad.

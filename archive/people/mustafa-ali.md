@@ -357,6 +357,35 @@ Volcado: [`../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md`](../
 
 Volcado: [`../../notebook/2026-11-06-s03-tna-impact-051126.md`](../../notebook/2026-11-06-s03-tna-impact-051126.md)
 
+
+### Sesión 2026-12-10 s01 — TNA iMPACT! 12/11/2026
+
+- TNA Thursday Night iMPACT! (AMC), 12/11/2026 (go-home de Destination X), 00:24:00 — [Jason Hotch, ahora x2 campeón: nuevos retadores y AJ Francis](../segments/2026-11-12-jason-hotch-x2-campeon-nuevos-retadores-tna-impact.md) — **WE**.
+- TNA Thursday Night iMPACT! (AMC), 12/11/2026 (go-home de Destination X), 00:45:11 — [Mustafa Ali vs Frankie Kazarian (con Avery Styles)](../matches/2026-11-12-mustafa-ali-vs-frankie-kazarian-tna-impact.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-10-s01-tna-impact-2026-11-12.md`](../../notebook/2026-12-10-s01-tna-impact-2026-11-12.md)
+
+
+### Sesión 2026-12-10 s02 — TNA Destination X 2026
+
+- TNA Destination X 2026, 15/11/2026 (PPV), 01:14:18 — [Mustafa Ali vs Frankie Kazarian (c) — trofeo Call Your Shot](../matches/2026-11-15-mustafa-ali-vs-frankie-kazarian-2-call-your-shot-tna-destination-x-2026.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-10-s02-tna-destination-x-2026.md`](../../notebook/2026-12-10-s02-tna-destination-x-2026.md)
+
+
+### Sesión 2026-12-10 s03 — TNA iMPACT! 19/11/2026
+
+- TNA Thursday Night iMPACT! (AMC), 19/11/2026, 00:57:56 — [Mustafa Ali, full gimmick: promo con la confianza renovada](../segments/2026-11-19-mustafa-ali-full-gimmick-promo-amenaza-al-main-event-tna-impact.md) — **WE+**.
+
+Volcado: [`../../notebook/2026-12-10-s03-tna-impact-2026-11-19.md`](../../notebook/2026-12-10-s03-tna-impact-2026-11-19.md)
+
+
+### Sesión 2026-12-10 s04 — TNA iMPACT! 3/12/2026
+
+- TNA Thursday Night iMPACT! (AMC), 3/12/2026 (dictado como 2/12), 00:51:17 — [Triple Threat Revolver — retador #1 al TNA World Championship](../matches/2026-12-03-triple-threat-revolver-numero-1-tna-world-title-tna-impact.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-10-s04-tna-impact-2026-12-03.md`](../../notebook/2026-12-10-s04-tna-impact-2026-12-03.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real completo + nacimiento.

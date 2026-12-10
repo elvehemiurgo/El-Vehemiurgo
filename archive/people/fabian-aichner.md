@@ -116,6 +116,22 @@ Volcado: [`../../notebook/2026-11-03-s01-tna-impact-septiembre-octubre-bound-for
 
 Volcado: [`../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md`](../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md)
 
+
+### Sesión 2026-12-10 s02 — TNA Destination X 2026
+
+- TNA Destination X 2026, 15/11/2026 (PPV), 00:51:11 — [World X Cup: Amir Jordan vs Jason Hotch vs Ricky Sosa vs Fabian Aichner vs Home Town Man](../matches/2026-11-15-super-x-cup-amir-jordan-hotch-sosa-aichner-home-town-man-tna-destination-x-2026.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-10-s02-tna-destination-x-2026.md`](../../notebook/2026-12-10-s02-tna-destination-x-2026.md)
+
+
+### Sesión 2026-12-10 s04 — TNA iMPACT! 3/12/2026
+
+- TNA Thursday Night iMPACT! (AMC), 3/12/2026 (dictado como 2/12), 00:13:46 — [Fabian Aichner: promo backstage](../segments/2026-12-03-fabian-aichner-promo-backstage-tna-impact.md) — **WE**.
+- TNA Thursday Night iMPACT! (AMC), 3/12/2026 (dictado como 2/12), 00:27:10 — [Jason Hotch (c) vs Fabian Aichner — TNA International Championship](../matches/2026-12-03-fabian-aichner-vs-jason-hotch-international-title-tna-impact.md) — **ICC+**.
+- TNA Thursday Night iMPACT! (AMC), 3/12/2026 (dictado como 2/12), 00:44:53 — [Heel turn de Aichner: ataca a Hotch tras el apretón de manos](../segments/2026-12-03-heel-turn-de-aichner-ataca-a-hotch-post-match-tna-impact.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-10-s04-tna-impact-2026-12-03.md`](../../notebook/2026-12-10-s04-tna-impact-2026-12-03.md)
+
 ## Pendientes / huecos
 
 - [ ] Trayectoria WWE con fechas; fecha exacta del debut en TNA.

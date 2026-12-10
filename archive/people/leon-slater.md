@@ -386,6 +386,29 @@ Volcado: [`../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md`](../
 
 Volcado: [`../../notebook/2026-11-06-s03-tna-impact-051126.md`](../../notebook/2026-11-06-s03-tna-impact-051126.md)
 
+
+### Sesión 2026-12-10 s01 — TNA iMPACT! 12/11/2026
+
+- TNA Thursday Night iMPACT! (AMC), 12/11/2026 (go-home de Destination X), 01:07:06 — [Promo de Leon Slater como face: listo para ser el campeón real](../segments/2026-11-12-promo-de-leon-slater-como-face-listo-para-ser-campeon-tna-impact.md) — **WE+**.
+
+Volcado: [`../../notebook/2026-12-10-s01-tna-impact-2026-11-12.md`](../../notebook/2026-12-10-s01-tna-impact-2026-11-12.md)
+
+
+### Sesión 2026-12-10 s02 — TNA Destination X 2026
+
+- TNA Destination X 2026, 15/11/2026 (PPV), 00:21:10 — [Promo improvisada de Leon Slater: reto abierto](../segments/2026-11-15-promo-improvisada-de-leon-slater-reto-abierto-tna-destination-x-2026.md) — **WE+**.
+- TNA Destination X 2026, 15/11/2026 (PPV), 02:08:28 — [Leon Slater (c) vs Trey Miguel — TNA World Championship](../matches/2026-11-15-leon-slater-vs-trey-miguel-tna-world-title-tna-destination-x-2026.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-10-s02-tna-destination-x-2026.md`](../../notebook/2026-12-10-s02-tna-destination-x-2026.md)
+
+
+### Sesión 2026-12-10 s03 — TNA iMPACT! 19/11/2026
+
+- TNA Thursday Night iMPACT! (AMC), 19/11/2026, 00:57:56 — [Mustafa Ali, full gimmick: promo con la confianza renovada](../segments/2026-11-19-mustafa-ali-full-gimmick-promo-amenaza-al-main-event-tna-impact.md) — **WE+**.
+- TNA Thursday Night iMPACT! (AMC), 19/11/2026, 01:14:34 — [Leon Slater (c) vs Nic Nemeth — revancha por el TNA World Championship](../matches/2026-11-19-nic-nemeth-vs-leon-slater-revancha-tna-world-title-tna-impact.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-10-s03-tna-impact-2026-11-19.md`](../../notebook/2026-12-10-s03-tna-impact-2026-11-19.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real + edad exacta + ciudad de origen británico.

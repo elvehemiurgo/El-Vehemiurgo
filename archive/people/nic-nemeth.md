@@ -271,6 +271,20 @@ Volcado: [`../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md`](../
 
 Volcado: [`../../notebook/2026-11-06-s03-tna-impact-051126.md`](../../notebook/2026-11-06-s03-tna-impact-051126.md)
 
+
+### Sesión 2026-12-10 s01 — TNA iMPACT! 12/11/2026
+
+- TNA Thursday Night iMPACT! (AMC), 12/11/2026 (go-home de Destination X), 00:43:42 — [Nic Nemeth, promo contra Santino Marella](../segments/2026-11-12-nic-nemeth-promo-contra-santino-tna-impact.md) — **sin clase**.
+
+Volcado: [`../../notebook/2026-12-10-s01-tna-impact-2026-11-12.md`](../../notebook/2026-12-10-s01-tna-impact-2026-11-12.md)
+
+
+### Sesión 2026-12-10 s03 — TNA iMPACT! 19/11/2026
+
+- TNA Thursday Night iMPACT! (AMC), 19/11/2026, 01:14:34 — [Leon Slater (c) vs Nic Nemeth — revancha por el TNA World Championship](../matches/2026-11-19-nic-nemeth-vs-leon-slater-revancha-tna-world-title-tna-impact.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-10-s03-tna-impact-2026-11-19.md`](../../notebook/2026-12-10-s03-tna-impact-2026-11-19.md)
+
 ## Pendientes / huecos
 
 - [ ] Reign TNA World Champion (fechas exactas).

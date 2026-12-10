@@ -156,6 +156,35 @@ Volcado: [`../../notebook/2026-11-03-s01-tna-impact-septiembre-octubre-bound-for
 
 Volcado: [`../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md`](../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md)
 
+
+### Sesión 2026-12-10 s01 — TNA iMPACT! 12/11/2026
+
+- TNA Thursday Night iMPACT! (AMC), 12/11/2026 (go-home de Destination X), 00:01:59 — [Elayna Black vs Heather by Elegance](../matches/2026-11-12-elayna-black-vs-heather-by-elegance-tna-impact.md) — **WE**.
+- TNA Thursday Night iMPACT! (AMC), 12/11/2026 (go-home de Destination X), 00:39:22 — [M by Elegance, full heel y en solitario: el cambio gradual de gimmick](../segments/2026-11-12-m-by-elegance-full-heel-sola-gimmick-gradual-tna-impact.md) — **sin clase**.
+
+Volcado: [`../../notebook/2026-12-10-s01-tna-impact-2026-11-12.md`](../../notebook/2026-12-10-s01-tna-impact-2026-11-12.md)
+
+
+### Sesión 2026-12-10 s02 — TNA Destination X 2026
+
+- TNA Destination X 2026, 15/11/2026 (PPV), 00:06:00 — [M by Elegance vs Heather by Elegance vs Kiera Hogan vs Tasha Steelz vs Shotzi Blackheart vs Shayna Baszler — Ultimate X (Knockouts)](../matches/2026-11-15-ultimate-x-knockouts-m-heather-kiera-tasha-shotzi-shayna-tna-destination-x-2026.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-10-s02-tna-destination-x-2026.md`](../../notebook/2026-12-10-s02-tna-destination-x-2026.md)
+
+
+### Sesión 2026-12-10 s03 — TNA iMPACT! 19/11/2026
+
+- TNA Thursday Night iMPACT! (AMC), 19/11/2026, 00:26:51 — [Segmento backstage de M by Elegance y Heather by Elegance](../segments/2026-11-19-m-y-heather-segmento-backstage-tna-impact.md) — **sin clase**.
+
+Volcado: [`../../notebook/2026-12-10-s03-tna-impact-2026-11-19.md`](../../notebook/2026-12-10-s03-tna-impact-2026-11-19.md)
+
+
+### Sesión 2026-12-10 s04 — TNA iMPACT! 3/12/2026
+
+- TNA Thursday Night iMPACT! (AMC), 3/12/2026 (dictado como 2/12), 00:17:04 — [Segmento de la Elegance Brand: el reveal y el face turn de Heather](../segments/2026-12-03-segmento-de-la-elegance-brand-reveal-heather-face-turn-tna-impact.md) — **sin clase**.
+
+Volcado: [`../../notebook/2026-12-10-s04-tna-impact-2026-12-03.md`](../../notebook/2026-12-10-s04-tna-impact-2026-12-03.md)
+
 ## Pendientes / huecos
 
 - [ ] Fecha y lugar de nacimiento.

@@ -112,6 +112,13 @@ Volcado: [`../../notebook/2026-11-05-s01-tna-impact-octubre-2026-dothan.md`](../
 
 Volcado: [`../../notebook/2026-11-06-s03-tna-impact-051126.md`](../../notebook/2026-11-06-s03-tna-impact-051126.md)
 
+
+### Sesión 2026-12-10 s03 — TNA iMPACT! 19/11/2026
+
+- TNA Thursday Night iMPACT! (AMC), 19/11/2026, 00:31:23 — [APEX (Shayna Baszler & Zoey Serrano) & Fire 'N Flava (Kiera Hogan & Tasha Steelz) vs Gabby Forza, Indi Hartwell & Shotzi Blackheart — handicap 4 contra 3 (Allie atacada backstage)](../matches/2026-11-19-apex-y-fire-n-flava-vs-forza-indi-y-shotzi-handicap-tna-impact.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-10-s03-tna-impact-2026-11-19.md`](../../notebook/2026-12-10-s03-tna-impact-2026-11-19.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real, debut, trayectoria completa.

@@ -52,6 +52,13 @@ la secuencia como *la heel haciendo trampa*, Diva Dirt como *la
 **Piezas de la sesión**:
 [4-way de Knockouts](../matches/2013-02-21-4-way-knockouts-velvet-sky-nueva-campeona-tna-impact.md) (WE, como árbitra)
 
+
+### Sesión 2026-12-10 s03 — TNA iMPACT! 19/11/2026
+
+- TNA Thursday Night iMPACT! (AMC), 19/11/2026, 00:51:29 — [The Dollhouse regresa: Hudson y Moore se quedan en TV; qué hacer con Taryn Terrell](../segments/2026-11-19-the-dollhouse-regresa-hudson-moore-taryn-terrell-tna-impact.md) — **sin clase**.
+
+Volcado: [`../../notebook/2026-12-10-s03-tna-impact-2026-11-19.md`](../../notebook/2026-12-10-s03-tna-impact-2026-11-19.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real, trayectoria previa (WWE) y posterior.

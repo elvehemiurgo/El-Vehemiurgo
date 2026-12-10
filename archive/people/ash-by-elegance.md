@@ -138,6 +138,13 @@ Volcado: [`../../notebook/2026-10-22-s01-tna-impact-junio-slammiversary-2026.md`
 
 Volcado: [`../../notebook/2026-10-29-s01-tna-impact-300726-a-200826.md`](../../notebook/2026-10-29-s01-tna-impact-300726-a-200826.md)
 
+
+### Sesión 2026-12-10 s01 — TNA iMPACT! 12/11/2026
+
+- TNA Thursday Night iMPACT! (AMC), 12/11/2026 (go-home de Destination X), 00:39:22 — [M by Elegance, full heel y en solitario: el cambio gradual de gimmick](../segments/2026-11-12-m-by-elegance-full-heel-sola-gimmick-gradual-tna-impact.md) — **sin clase**.
+
+Volcado: [`../../notebook/2026-12-10-s01-tna-impact-2026-11-12.md`](../../notebook/2026-12-10-s01-tna-impact-2026-11-12.md)
+
 ## Pendientes / huecos
 
 - [ ] Fecha y lugar de nacimiento.
