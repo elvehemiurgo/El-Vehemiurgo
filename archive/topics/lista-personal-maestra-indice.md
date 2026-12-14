@@ -27,7 +27,7 @@ reescribible: parsing posicional, normalización de nombres al canon
 
 **Conteo actual (2026-08-22)**: **732 entradas** en la lista verbatim —
 **129 integradas** (con marca `(✓)` y ficha) · **603 pendientes**.
-El archive tiene **1968 fichas individuales** (1022 matches +
+El archive tiene **1969 fichas individuales** (1023 matches +
 946 segments); 129 de ellas están linkeadas 1-a-1 desde bullets
 `(✓)` — el resto son piezas abiertas sin bullet propio (centerpieces de
 cluster, drops mid-sesión, dossiers).

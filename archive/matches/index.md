@@ -20,6 +20,7 @@ con cada cambio de estado.
 | 2026-12-03 | Gabby Forza vs Zoey Serrano | TNA / iMPACT! | PW·FS·WE | ICC | en-investigacion | 1 | [→](2026-12-03-gabby-forza-vs-zoey-serrano-tna-impact.md) |
 | 2026-12-03 | Triple Threat Revolver — retador #1 al TNA World Championship | TNA / iMPACT! | PW·FS·WE | ICC | en-investigacion | 1 | [→](2026-12-03-triple-threat-revolver-numero-1-tna-world-title-tna-impact.md) |
 | 2026-12-02 | Jay White vs Brody King | AEW / Dynamite & Collision | PW·FS·WE | ICC | en-investigacion | 1 | [→](2026-12-02-jay-white-vs-brody-king-aew-dynamite-collision.md) |
+| 2026-12-02 | The Kasper Brothers & FTR vs Motor City Machine Guns & The Young Bucks — ocho hombres | AEW / Dynamite & Collision | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2026-12-02-kasper-brothers-y-ftr-vs-mcmg-y-young-bucks-aew-dynamite-collision.md) |
 | 2026-12-02 | Kyle Fletcher vs Mark Davis vs Mistico — triple threat (rumbo a la lucha de escaleras) | AEW / Dynamite & Collision | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2026-12-02-kyle-fletcher-vs-mark-davis-vs-mistico-aew-dynamite-collision.md) |
 | 2026-11-25 | Jay White vs Hangman Adam Page — Continental Classic (Blue League) | AEW / Dynamite | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2026-11-25-jay-white-vs-hangman-adam-page-aew-dynamite.md) |
 | 2026-11-25 | The Family (Don Callis Family) vs Griff Garrison, Nick Comoroto y talento independiente — squash de Acción de Gracias | AEW / Dynamite | WE | — | en-investigacion | 1 | [→](2026-11-25-the-family-thanksgiving-squash-aew-dynamite.md) |

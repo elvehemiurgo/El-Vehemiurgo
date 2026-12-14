@@ -141,6 +141,13 @@ Volcado: [`../../notebook/2026-11-18-s01-aew-full-gear-2026.md`](../../notebook/
 
 Volcado: [`../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md`](../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md)
 
+
+### Sesión 2026-12-14 s08 — AEW Dynamite & Collision 2/12/2026 (parte Collision)
+
+- AEW Dynamite & Collision, 2/12/2026 (parte Collision, según el encabezado dictado), 00:46:53 — [The Kasper Brothers & FTR vs Motor City Machine Guns & The Young Bucks — ocho hombres](../matches/2026-12-02-kasper-brothers-y-ftr-vs-mcmg-y-young-bucks-aew-dynamite-collision.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-14-s08-aew-collision-2026-12-02.md`](../../notebook/2026-12-14-s08-aew-collision-2026-12-02.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombres reales, debut, trayectoria (ROH/WWE/AEW) con fechas.

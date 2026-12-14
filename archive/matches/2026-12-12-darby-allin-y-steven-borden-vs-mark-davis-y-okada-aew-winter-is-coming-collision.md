@@ -5,7 +5,7 @@ participantes: ["Darby Allin", "Steven Borden", "Mark Davis", "Okada"]
 empresa: "AEW"
 programa: "Collision: Winter Is Coming"
 fecha: 2026-12-12
-ciudad: "[verif]"
+ciudad: "Monterrey, México"
 recinto: "[verif]"
 tipo_match: "tag team"
 estipulacion: "showcase para Steven Borden"
