@@ -333,6 +333,20 @@ Volcado: [`../../notebook/2026-11-11-s01-aew-dynamite-collision-fright-night-blo
 
 Volcado: [`../../notebook/2026-11-18-s01-aew-full-gear-2026.md`](../../notebook/2026-11-18-s01-aew-full-gear-2026.md)
 
+
+### Sesión 2026-12-14 s04 — AEW Dynamite & Collision 2/12/2026
+
+- AEW Dynamite & Collision, 2/12/2026, 01:45:57 — [Kyle Fletcher vs Mark Davis vs Mistico — triple threat (rumbo a la lucha de escaleras)](../matches/2026-12-02-kyle-fletcher-vs-mark-davis-vs-mistico-aew-dynamite-collision.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-14-s04-aew-dynamite-collision-2026-12-02.md`](../../notebook/2026-12-14-s04-aew-dynamite-collision-2026-12-02.md)
+
+
+### Sesión 2026-12-14 s07 — AEW Collision WIC 12/12/2026
+
+- AEW Collision: Winter Is Coming, 12/12/2026 (dictado como 11/12), 00:04:36 — [Darby Allin & Steven Borden vs Mark Davis & Okada](../matches/2026-12-12-darby-allin-y-steven-borden-vs-mark-davis-y-okada-aew-winter-is-coming-collision.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-14-s07-aew-collision-winter-is-coming-2026-12-12.md`](../../notebook/2026-12-14-s07-aew-collision-winter-is-coming-2026-12-12.md)
+
 ## Pendientes / huecos
 
 - [ ] Origen exacto del grudge con Andrade — [verif].

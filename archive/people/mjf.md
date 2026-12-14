@@ -857,6 +857,38 @@ Volcado: [`../../notebook/2026-11-18-s01-aew-full-gear-2026.md`](../../notebook/
 
 Volcado: [`../../notebook/2026-11-18-s02-aew-full-gear-2026-regreso-mjf.md`](../../notebook/2026-11-18-s02-aew-full-gear-2026-regreso-mjf.md)
 
+
+### Sesión 2026-12-14 s01 — AEW Dynamite 18/11/2026
+
+- AEW Dynamite, 18/11/2026, 00:56:09 — [MJF de vuelta en Dynamite](../segments/2026-11-18-mjf-de-vuelta-en-dynamite-aew-dynamite.md) — **WE+**.
+
+Volcado: [`../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md`](../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md)
+
+
+### Sesión 2026-12-14 s03 — AEW Dynamite 25/11/2026
+
+- AEW Dynamite, 25/11/2026, 01:43:32 — [Promo de MJF](../segments/2026-11-25-mjf-promo-aew-dynamite.md) — **WE**.
+- AEW Dynamite, 25/11/2026, 01:52:34 — [Kyle Fletcher tiene un momentazo con MJF](../segments/2026-11-25-kyle-fletcher-momentazo-con-mjf-aew-dynamite.md) — **WE+**.
+
+Volcado: [`../../notebook/2026-12-14-s03-aew-dynamite-2026-11-25.md`](../../notebook/2026-12-14-s03-aew-dynamite-2026-11-25.md)
+
+
+### Sesión 2026-12-14 s04 — AEW Dynamite & Collision 2/12/2026
+
+- AEW Dynamite & Collision, 2/12/2026, 00:03:57 — [Ospreay regresa, alistándose para la lucha de escaleras; respuesta de MJF](../segments/2026-12-02-ospreay-regresa-lucha-de-escaleras-respuesta-de-mjf-aew-dynamite-collision.md) — **WE**.
+- AEW Dynamite & Collision, 2/12/2026, 00:17:20 — [El paso al costado de Ospreay: el título vacante y Fletcher](../segments/2026-12-02-ospreay-da-un-paso-al-costado-vacante-fletcher-heel-vs-heel-aew-dynamite-collision.md) — **WE+**.
+- AEW Dynamite & Collision, 2/12/2026, 02:04:19 — [El careo final con MJF](../segments/2026-12-02-careo-final-con-mjf-aew-dynamite-collision.md) — **WE+**.
+
+Volcado: [`../../notebook/2026-12-14-s04-aew-dynamite-collision-2026-12-02.md`](../../notebook/2026-12-14-s04-aew-dynamite-collision-2026-12-02.md)
+
+
+### Sesión 2026-12-14 s06 — AEW Dynamite WIC 9/12/2026
+
+- AEW Dynamite: Winter Is Coming, 9/12/2026, 00:01:04 — [Promo backstage de MJF](../segments/2026-12-09-mjf-promo-backstage-aew-winter-is-coming-dynamite.md) — **WE**.
+- AEW Dynamite: Winter Is Coming, 9/12/2026, 00:50:37 — [Segmento in ring de MJF](../segments/2026-12-09-mjf-segmento-in-ring-aew-winter-is-coming-dynamite.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-14-s06-aew-dynamite-winter-is-coming-2026-12-09.md`](../../notebook/2026-12-14-s06-aew-dynamite-winter-is-coming-2026-12-09.md)
+
 ## Pendientes
 
 - [ ] MJF vs Hangman Revolution 2026 match — pieza individual

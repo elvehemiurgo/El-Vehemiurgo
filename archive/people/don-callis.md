@@ -255,6 +255,20 @@ Volcado: [`../../notebook/2026-11-11-s01-aew-dynamite-collision-fright-night-blo
 
 Volcado: [`../../notebook/2026-11-18-s01-aew-full-gear-2026.md`](../../notebook/2026-11-18-s01-aew-full-gear-2026.md)
 
+
+### Sesión 2026-12-14 s01 — AEW Dynamite 18/11/2026
+
+- AEW Dynamite, 18/11/2026, 00:45:39 — [Promo de Don Callis: el foco pasa a Kevin Knight](../segments/2026-11-18-don-callis-promo-kevin-knight-aew-dynamite.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md`](../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md)
+
+
+### Sesión 2026-12-14 s05 — AEW Collision 5/12/2026
+
+- AEW Collision, 5/12/2026, 00:44:41 — [Don Callis: segmento burlándose de Copeland](../segments/2026-12-05-don-callis-segment-burlandose-de-copeland-aew-collision.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-14-s05-aew-collision-2026-12-05.md`](../../notebook/2026-12-14-s05-aew-collision-2026-12-05.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real, debut, trayectoria (comentarista/manager/

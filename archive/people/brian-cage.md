@@ -65,6 +65,13 @@ concentra en Fletcher, Doyle y Bailey.
 
 Volcado: [`../../notebook/2026-11-06-s01-aew-collision-grand-slam-france-dynamite-collision-octubre.md`](../../notebook/2026-11-06-s01-aew-collision-grand-slam-france-dynamite-collision-octubre.md)
 
+
+### Sesión 2026-12-14 s01 — AEW Dynamite 18/11/2026
+
+- AEW Dynamite, 18/11/2026, 00:45:39 — [Promo de Don Callis: el foco pasa a Kevin Knight](../segments/2026-11-18-don-callis-promo-kevin-knight-aew-dynamite.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md`](../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md)
+
 ## Pendientes / huecos
 
 - [ ] Datos de identificación completos.

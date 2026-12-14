@@ -291,6 +291,13 @@ titular contra Mercedes Moné. Pieza:
 
 Volcado: [`../../notebook/2026-11-06-s01-aew-collision-grand-slam-france-dynamite-collision-octubre.md`](../../notebook/2026-11-06-s01-aew-collision-grand-slam-france-dynamite-collision-octubre.md)
 
+
+### Sesión 2026-12-14 s02 — AEW Collision 21/11/2026
+
+- AEW Collision, 21/11/2026, 01:28:22 — [Thekla: buenas promos](../segments/2026-11-21-thekla-promos-aew-collision.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-14-s02-aew-collision-2026-11-21.md`](../../notebook/2026-12-14-s02-aew-collision-2026-11-21.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real + nacimiento + origen austríaco exactos.

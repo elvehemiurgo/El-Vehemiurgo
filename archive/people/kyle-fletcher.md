@@ -312,6 +312,38 @@ Volcado: [`../../notebook/2026-11-18-s01-aew-full-gear-2026.md`](../../notebook/
 
 Volcado: [`../../notebook/2026-11-18-s03-czw-best-of-the-best-xiii-2014.md`](../../notebook/2026-11-18-s03-czw-best-of-the-best-xiii-2014.md)
 
+
+### Sesión 2026-12-14 s01 — AEW Dynamite 18/11/2026
+
+- AEW Dynamite, 18/11/2026, 00:02:52 — [Will Ospreay y Kyle Fletcher, backstage](../segments/2026-11-18-ospreay-y-fletcher-backstage-aew-dynamite.md) — **sin clase**.
+- AEW Dynamite, 18/11/2026, 00:45:39 — [Promo de Don Callis: el foco pasa a Kevin Knight](../segments/2026-11-18-don-callis-promo-kevin-knight-aew-dynamite.md) — **WE**.
+- AEW Dynamite, 18/11/2026, 01:55:19 — [Promo de Kyle Fletcher: Andrade, próximo rival](../segments/2026-11-18-kyle-fletcher-promo-contra-andrade-aew-dynamite.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md`](../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md)
+
+
+### Sesión 2026-12-14 s03 — AEW Dynamite 25/11/2026
+
+- AEW Dynamite, 25/11/2026, 01:52:34 — [Kyle Fletcher tiene un momentazo con MJF](../segments/2026-11-25-kyle-fletcher-momentazo-con-mjf-aew-dynamite.md) — **WE+**.
+
+Volcado: [`../../notebook/2026-12-14-s03-aew-dynamite-2026-11-25.md`](../../notebook/2026-12-14-s03-aew-dynamite-2026-11-25.md)
+
+
+### Sesión 2026-12-14 s04 — AEW Dynamite & Collision 2/12/2026
+
+- AEW Dynamite & Collision, 2/12/2026, 00:17:20 — [El paso al costado de Ospreay: el título vacante y Fletcher](../segments/2026-12-02-ospreay-da-un-paso-al-costado-vacante-fletcher-heel-vs-heel-aew-dynamite-collision.md) — **WE+**.
+- AEW Dynamite & Collision, 2/12/2026, 01:45:57 — [Kyle Fletcher vs Mark Davis vs Mistico — triple threat (rumbo a la lucha de escaleras)](../matches/2026-12-02-kyle-fletcher-vs-mark-davis-vs-mistico-aew-dynamite-collision.md) — **ICC+**.
+- AEW Dynamite & Collision, 2/12/2026, 02:04:19 — [El careo final con MJF](../segments/2026-12-02-careo-final-con-mjf-aew-dynamite-collision.md) — **WE+**.
+
+Volcado: [`../../notebook/2026-12-14-s04-aew-dynamite-collision-2026-12-02.md`](../../notebook/2026-12-14-s04-aew-dynamite-collision-2026-12-02.md)
+
+
+### Sesión 2026-12-14 s06 — AEW Dynamite WIC 9/12/2026
+
+- AEW Dynamite: Winter Is Coming, 9/12/2026, 00:50:37 — [Segmento in ring de MJF](../segments/2026-12-09-mjf-segmento-in-ring-aew-winter-is-coming-dynamite.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-14-s06-aew-dynamite-winter-is-coming-2026-12-09.md`](../../notebook/2026-12-14-s06-aew-dynamite-winter-is-coming-2026-12-09.md)
+
 ## Pendientes / huecos
 
 - [ ] [verif] "el turn de Fletcher" mencionado en s20 — ¿evento

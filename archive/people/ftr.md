@@ -134,6 +134,13 @@ Volcado: [`../../notebook/2026-11-12-s01-aew-dynamite-collision-111126.md`](../.
 
 Volcado: [`../../notebook/2026-11-18-s01-aew-full-gear-2026.md`](../../notebook/2026-11-18-s01-aew-full-gear-2026.md)
 
+
+### Sesión 2026-12-14 s01 — AEW Dynamite 18/11/2026
+
+- AEW Dynamite, 18/11/2026, 00:49:57 — [FTR y los Kasper Brothers, con Stokely Hathaway](../segments/2026-11-18-heels-ftr-y-casper-brothers-con-hathaway-aew-dynamite.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md`](../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombres reales, debut, trayectoria (ROH/WWE/AEW) con fechas.

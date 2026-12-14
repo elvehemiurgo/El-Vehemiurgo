@@ -475,6 +475,22 @@ Volcado: [`../../notebook/2026-11-18-s01-aew-full-gear-2026.md`](../../notebook/
 
 Volcado: [`../../notebook/2026-11-18-s02-aew-full-gear-2026-regreso-mjf.md`](../../notebook/2026-11-18-s02-aew-full-gear-2026-regreso-mjf.md)
 
+
+### Sesión 2026-12-14 s01 — AEW Dynamite 18/11/2026
+
+- AEW Dynamite, 18/11/2026, 00:02:52 — [Will Ospreay y Kyle Fletcher, backstage](../segments/2026-11-18-ospreay-y-fletcher-backstage-aew-dynamite.md) — **sin clase**.
+- AEW Dynamite, 18/11/2026, 00:56:09 — [MJF de vuelta en Dynamite](../segments/2026-11-18-mjf-de-vuelta-en-dynamite-aew-dynamite.md) — **WE+**.
+
+Volcado: [`../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md`](../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md)
+
+
+### Sesión 2026-12-14 s04 — AEW Dynamite & Collision 2/12/2026
+
+- AEW Dynamite & Collision, 2/12/2026, 00:03:57 — [Ospreay regresa, alistándose para la lucha de escaleras; respuesta de MJF](../segments/2026-12-02-ospreay-regresa-lucha-de-escaleras-respuesta-de-mjf-aew-dynamite-collision.md) — **WE**.
+- AEW Dynamite & Collision, 2/12/2026, 00:17:20 — [El paso al costado de Ospreay: el título vacante y Fletcher](../segments/2026-12-02-ospreay-da-un-paso-al-costado-vacante-fletcher-heel-vs-heel-aew-dynamite-collision.md) — **WE+**.
+
+Volcado: [`../../notebook/2026-12-14-s04-aew-dynamite-collision-2026-12-02.md`](../../notebook/2026-12-14-s04-aew-dynamite-collision-2026-12-02.md)
+
 ## Pendientes
 
 - [ ] Best of Super Juniors 2016 winner — pieza editorial.

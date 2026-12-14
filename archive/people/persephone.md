@@ -296,6 +296,13 @@ Volcado: [`../../notebook/2026-11-06-s02-aew-wrestledream-2026.md`](../../notebo
 
 Volcado: [`../../notebook/2026-11-11-s01-aew-dynamite-collision-fright-night-blood-and-guts.md`](../../notebook/2026-11-11-s01-aew-dynamite-collision-fright-night-blood-and-guts.md)
 
+
+### Sesión 2026-12-14 s05 — AEW Collision 5/12/2026
+
+- AEW Collision, 5/12/2026, 01:20:34 — [Maya World vs Persephone (rematch)](../matches/2026-12-05-maya-world-vs-persephone-rematch-aew-collision.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-14-s05-aew-collision-2026-12-05.md`](../../notebook/2026-12-14-s05-aew-collision-2026-12-05.md)
+
 ## Pendientes / huecos
 
 - [ ] **Nombre real + origen + edad + background pre-CMLL**.

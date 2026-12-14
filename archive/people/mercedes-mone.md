@@ -118,6 +118,20 @@ Volcado: [`../../notebook/2026-11-11-s01-aew-dynamite-collision-fright-night-blo
 
 Volcado: [`../../notebook/2026-11-12-s01-aew-dynamite-collision-111126.md`](../../notebook/2026-11-12-s01-aew-dynamite-collision-111126.md)
 
+
+### Sesión 2026-12-14 s01 — AEW Dynamite 18/11/2026
+
+- AEW Dynamite, 18/11/2026, 01:30:20 — [The Cut: entrada con Jay White y Mercedes Moné](../segments/2026-11-18-the-cut-entrada-jay-white-mercedes-aew-dynamite.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md`](../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md)
+
+
+### Sesión 2026-12-14 s05 — AEW Collision 5/12/2026
+
+- AEW Collision, 5/12/2026, 00:53:10 — [Mercedes Moné (c) vs AZM — AEW Women's World Championship](../matches/2026-12-05-azm-vs-mercedes-mone-womens-title-aew-collision.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-14-s05-aew-collision-2026-12-05.md`](../../notebook/2026-12-14-s05-aew-collision-2026-12-05.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real, trayectoria completa (WWE Sasha Banks →

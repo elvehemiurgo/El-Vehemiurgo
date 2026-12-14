@@ -227,6 +227,13 @@ Volcado: [`../../notebook/2026-11-06-s01-aew-collision-grand-slam-france-dynamit
 
 Volcado: [`../../notebook/2026-11-18-s02-aew-full-gear-2026-regreso-mjf.md`](../../notebook/2026-11-18-s02-aew-full-gear-2026-regreso-mjf.md)
 
+
+### Sesión 2026-12-14 s01 — AEW Dynamite 18/11/2026
+
+- AEW Dynamite, 18/11/2026, 01:55:19 — [Promo de Kyle Fletcher: Andrade, próximo rival](../segments/2026-11-18-kyle-fletcher-promo-contra-andrade-aew-dynamite.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md`](../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real, debut, trayectoria (Lucha Underground/NXT/AEW)

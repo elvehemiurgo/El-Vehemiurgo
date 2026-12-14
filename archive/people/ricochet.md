@@ -128,6 +128,13 @@ Volcado: [`../../notebook/2026-11-06-s01-aew-collision-grand-slam-france-dynamit
 
 Volcado: [`../../notebook/2026-11-06-s02-aew-wrestledream-2026.md`](../../notebook/2026-11-06-s02-aew-wrestledream-2026.md)
 
+
+### Sesión 2026-12-14 s02 — AEW Collision 21/11/2026
+
+- AEW Collision, 21/11/2026, 01:44:20 — [Jay White vs Ricochet — Continental Classic (Blue League)](../matches/2026-11-21-jay-white-vs-ricochet-aew-collision.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-14-s02-aew-collision-2026-11-21.md`](../../notebook/2026-12-14-s02-aew-collision-2026-11-21.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real, trayectoria completa (NJPW/PWG/WWE/AEW) con

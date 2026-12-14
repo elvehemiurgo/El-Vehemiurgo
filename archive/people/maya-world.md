@@ -141,6 +141,20 @@ Volcado: [`../../notebook/2026-11-11-s01-aew-dynamite-collision-fright-night-blo
 
 Volcado: [`../../notebook/2026-11-12-s01-aew-dynamite-collision-111126.md`](../../notebook/2026-11-12-s01-aew-dynamite-collision-111126.md)
 
+
+### Sesión 2026-12-14 s01 — AEW Dynamite 18/11/2026
+
+- AEW Dynamite, 18/11/2026, 01:37:57 — [Queen Aminata (c) vs AZM vs Mina Shirakawa vs Maya World — AEW TBS Championship (four way)](../matches/2026-11-18-azm-vs-mina-shirakawa-vs-maya-world-vs-queen-aminata-tbs-title-aew-dynamite.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md`](../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md)
+
+
+### Sesión 2026-12-14 s05 — AEW Collision 5/12/2026
+
+- AEW Collision, 5/12/2026, 01:20:34 — [Maya World vs Persephone (rematch)](../matches/2026-12-05-maya-world-vs-persephone-rematch-aew-collision.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-14-s05-aew-collision-2026-12-05.md`](../../notebook/2026-12-14-s05-aew-collision-2026-12-05.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real, origen, debut, trayectoria pre-AEW.

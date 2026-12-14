@@ -13,11 +13,21 @@ con cada cambio de estado.
 
 | Fecha | Match | Empresa / Programa | Clase | Corona | Estado | Veces | Archivo |
 |---|---|---|---|---|---|---|---|
+| 2026-12-12 | Darby Allin & Steven Borden vs Mark Davis & Okada | AEW / Collision: Winter Is Coming | PW·FS·WE | ICC | en-investigacion | 1 | [→](2026-12-12-darby-allin-y-steven-borden-vs-mark-davis-y-okada-aew-winter-is-coming-collision.md) |
+| 2026-12-05 | Mercedes Moné (c) vs AZM — AEW Women's World Championship | AEW / Collision | PW·FS·WE | ICC | en-investigacion | 1 | [→](2026-12-05-azm-vs-mercedes-mone-womens-title-aew-collision.md) |
+| 2026-12-05 | Maya World vs Persephone (rematch) | AEW / Collision | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2026-12-05-maya-world-vs-persephone-rematch-aew-collision.md) |
 | 2026-12-03 | Jason Hotch (c) vs Fabian Aichner — TNA International Championship | TNA / iMPACT! | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2026-12-03-fabian-aichner-vs-jason-hotch-international-title-tna-impact.md) |
 | 2026-12-03 | Gabby Forza vs Zoey Serrano | TNA / iMPACT! | PW·FS·WE | ICC | en-investigacion | 1 | [→](2026-12-03-gabby-forza-vs-zoey-serrano-tna-impact.md) |
 | 2026-12-03 | Triple Threat Revolver — retador #1 al TNA World Championship | TNA / iMPACT! | PW·FS·WE | ICC | en-investigacion | 1 | [→](2026-12-03-triple-threat-revolver-numero-1-tna-world-title-tna-impact.md) |
+| 2026-12-02 | Jay White vs Brody King | AEW / Dynamite & Collision | PW·FS·WE | ICC | en-investigacion | 1 | [→](2026-12-02-jay-white-vs-brody-king-aew-dynamite-collision.md) |
+| 2026-12-02 | Kyle Fletcher vs Mark Davis vs Mistico — triple threat (rumbo a la lucha de escaleras) | AEW / Dynamite & Collision | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2026-12-02-kyle-fletcher-vs-mark-davis-vs-mistico-aew-dynamite-collision.md) |
+| 2026-11-25 | Jay White vs Hangman Adam Page — Continental Classic (Blue League) | AEW / Dynamite | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2026-11-25-jay-white-vs-hangman-adam-page-aew-dynamite.md) |
+| 2026-11-25 | The Family (Don Callis Family) vs Griff Garrison, Nick Comoroto y talento independiente — squash de Acción de Gracias | AEW / Dynamite | WE | — | en-investigacion | 1 | [→](2026-11-25-the-family-thanksgiving-squash-aew-dynamite.md) |
+| 2026-11-21 | AZM vs Laynie Luck — squash | AEW / Collision | WE | — | en-investigacion | 1 | [→](2026-11-21-azm-squash-aew-collision.md) |
+| 2026-11-21 | Jay White vs Ricochet — Continental Classic (Blue League) | AEW / Collision | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2026-11-21-jay-white-vs-ricochet-aew-collision.md) |
 | 2026-11-19 | APEX (Shayna Baszler & Zoey Serrano) & Fire 'N Flava (Kiera Hogan & Tasha Steelz) vs Gabby Forza, Indi Hartwell & Shotzi Blackheart — handicap 4 contra 3 (Allie atacada backstage) | TNA / iMPACT! | PW·FS·WE | ICC | en-investigacion | 1 | [→](2026-11-19-apex-y-fire-n-flava-vs-forza-indi-y-shotzi-handicap-tna-impact.md) |
 | 2026-11-19 | Leon Slater (c) vs Nic Nemeth — revancha por el TNA World Championship | TNA / iMPACT! | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2026-11-19-nic-nemeth-vs-leon-slater-revancha-tna-world-title-tna-impact.md) |
+| 2026-11-18 | Queen Aminata (c) vs AZM vs Mina Shirakawa vs Maya World — AEW TBS Championship (four way) | AEW / Dynamite | PW·FS·WE | ICC | en-investigacion | 1 | [→](2026-11-18-azm-vs-mina-shirakawa-vs-maya-world-vs-queen-aminata-tbs-title-aew-dynamite.md) |
 | 2026-11-15 | Leon Slater (c) vs Trey Miguel — TNA World Championship | TNA / Destination X 2026 | PW·FS·WE | ICC | en-investigacion | 1 | [→](2026-11-15-leon-slater-vs-trey-miguel-tna-world-title-tna-destination-x-2026.md) |
 | 2026-11-15 | Mustafa Ali vs Frankie Kazarian (c) — trofeo Call Your Shot | TNA / Destination X 2026 | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2026-11-15-mustafa-ali-vs-frankie-kazarian-2-call-your-shot-tna-destination-x-2026.md) |
 | 2026-11-15 | World X Cup: Amir Jordan vs Jason Hotch vs Ricky Sosa vs Fabian Aichner vs Home Town Man | TNA / Destination X 2026 | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](2026-11-15-super-x-cup-amir-jordan-hotch-sosa-aichner-home-town-man-tna-destination-x-2026.md) |

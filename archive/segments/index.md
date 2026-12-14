@@ -12,12 +12,32 @@ cada alta y con cada cambio de estado.
 
 | Fecha | Segmento | Empresa / Programa | Tipo | Clase | Corona | Estado | Veces | Archivo |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-09 | Promo backstage de MJF | AEW / Dynamite: Winter Is Coming | promo backstage | WE | — | en-investigacion | 1 | [→](2026-12-09-mjf-promo-backstage-aew-winter-is-coming-dynamite.md) |
+| 2026-12-09 | Segmento in ring de MJF | AEW / Dynamite: Winter Is Coming | segmento in-ring | WE | — | en-investigacion | 1 | [→](2026-12-09-mjf-segmento-in-ring-aew-winter-is-coming-dynamite.md) |
+| 2026-12-05 | Don Callis: segmento burlándose de Copeland | AEW / Collision | segmento | WE | — | en-investigacion | 1 | [→](2026-12-05-don-callis-segment-burlandose-de-copeland-aew-collision.md) |
 | 2026-12-03 | Fabian Aichner: promo backstage | TNA / iMPACT! | promo backstage | WE | — | en-investigacion | 1 | [→](2026-12-03-fabian-aichner-promo-backstage-tna-impact.md) |
 | 2026-12-03 | Heel turn de Aichner: ataca a Hotch tras el apretón de manos | TNA / iMPACT! | post-match / heel turn | WE | — | en-investigacion | 1 | [→](2026-12-03-heel-turn-de-aichner-ataca-a-hotch-post-match-tna-impact.md) |
 | 2026-12-03 | Segmento de la Elegance Brand: el reveal y el face turn de Heather | TNA / iMPACT! | segmento | — | — | en-investigacion | 1 | [→](2026-12-03-segmento-de-la-elegance-brand-reveal-heather-face-turn-tna-impact.md) |
+| 2026-12-02 | El careo final con MJF | AEW / Dynamite & Collision | segmento final | WE+ | — | en-investigacion | 1 | [→](2026-12-02-careo-final-con-mjf-aew-dynamite-collision.md) |
+| 2026-12-02 | Promo de MCMG y Young Bucks en el mismo equipo | AEW / Dynamite & Collision | promo | WE+ | — | en-investigacion | 1 | [→](2026-12-02-mcmg-y-young-bucks-en-el-mismo-equipo-promo-aew-dynamite-collision.md) |
+| 2026-12-02 | El paso al costado de Ospreay: el título vacante y Fletcher | AEW / Dynamite & Collision | segmento / anuncio | WE+ | — | en-investigacion | 1 | [→](2026-12-02-ospreay-da-un-paso-al-costado-vacante-fletcher-heel-vs-heel-aew-dynamite-collision.md) |
+| 2026-12-02 | Ospreay regresa, alistándose para la lucha de escaleras; respuesta de MJF | AEW / Dynamite & Collision | segmento | WE | — | en-investigacion | 1 | [→](2026-12-02-ospreay-regresa-lucha-de-escaleras-respuesta-de-mjf-aew-dynamite-collision.md) |
+| 2026-11-25 | Kyle Fletcher tiene un momentazo con MJF | AEW / Dynamite | segmento | WE+ | — | en-investigacion | 1 | [→](2026-11-25-kyle-fletcher-momentazo-con-mjf-aew-dynamite.md) |
+| 2026-11-25 | Promo de MJF | AEW / Dynamite | promo | WE | — | en-investigacion | 1 | [→](2026-11-25-mjf-promo-aew-dynamite.md) |
+| 2026-11-25 | Programación para los Kasper Brothers y el drama con Stokely Hathaway | AEW / Dynamite | segmento / programación | — | — | en-investigacion | 1 | [→](2026-11-25-programacion-para-los-casper-brothers-big-stoke-aew-dynamite.md) |
+| 2026-11-25 | The Cut: entrada y promo de Jay White contra todos en el torneo | AEW / Dynamite | entrada / promo | WE | — | en-investigacion | 1 | [→](2026-11-25-the-cut-entrada-y-promo-de-jay-contra-todos-en-el-torneo-aew-dynamite.md) |
+| 2026-11-21 | Thekla: buenas promos | AEW / Collision | promo | WE | — | en-investigacion | 1 | [→](2026-11-21-thekla-promos-aew-collision.md) |
 | 2026-11-19 | Segmento backstage de M by Elegance y Heather by Elegance | TNA / iMPACT! | segmento backstage | — | — | en-investigacion | 1 | [→](2026-11-19-m-y-heather-segmento-backstage-tna-impact.md) |
 | 2026-11-19 | Mustafa Ali, full gimmick: promo con la confianza renovada | TNA / iMPACT! | promo | WE+ | — | en-investigacion | 1 | [→](2026-11-19-mustafa-ali-full-gimmick-promo-amenaza-al-main-event-tna-impact.md) |
 | 2026-11-19 | The Dollhouse regresa: Hudson y Moore se quedan en TV; qué hacer con Taryn Terrell | TNA / iMPACT! | segmento | — | — | en-investigacion | 1 | [→](2026-11-19-the-dollhouse-regresa-hudson-moore-taryn-terrell-tna-impact.md) |
+| 2026-11-18 | AZM aparece | AEW / Dynamite | aparición | WE | — | en-investigacion | 1 | [→](2026-11-18-azm-aparece-aew-dynamite.md) |
+| 2026-11-18 | Promo de Don Callis: el foco pasa a Kevin Knight | AEW / Dynamite | promo | WE | — | en-investigacion | 1 | [→](2026-11-18-don-callis-promo-kevin-knight-aew-dynamite.md) |
+| 2026-11-18 | FTR y los Kasper Brothers, con Stokely Hathaway | AEW / Dynamite | segmento | WE | — | en-investigacion | 1 | [→](2026-11-18-heels-ftr-y-casper-brothers-con-hathaway-aew-dynamite.md) |
+| 2026-11-18 | Promo de Kyle Fletcher: Andrade, próximo rival | AEW / Dynamite | promo | WE | — | en-investigacion | 1 | [→](2026-11-18-kyle-fletcher-promo-contra-andrade-aew-dynamite.md) |
+| 2026-11-18 | MCMG interrumpen a los Young Bucks | AEW / Dynamite | promo / interrupción | WE | — | en-investigacion | 1 | [→](2026-11-18-mcmg-interrumpen-a-los-young-bucks-aew-dynamite.md) |
+| 2026-11-18 | MJF de vuelta en Dynamite | AEW / Dynamite | promo / regreso | WE+ | — | en-investigacion | 1 | [→](2026-11-18-mjf-de-vuelta-en-dynamite-aew-dynamite.md) |
+| 2026-11-18 | Will Ospreay y Kyle Fletcher, backstage | AEW / Dynamite | segmento backstage | — | — | en-investigacion | 1 | [→](2026-11-18-ospreay-y-fletcher-backstage-aew-dynamite.md) |
+| 2026-11-18 | The Cut: entrada con Jay White y Mercedes Moné | AEW / Dynamite | entrada | WE | — | en-investigacion | 1 | [→](2026-11-18-the-cut-entrada-jay-white-mercedes-aew-dynamite.md) |
 | 2026-11-15 | Promo improvisada de Leon Slater: reto abierto | TNA / Destination X 2026 | promo | WE+ | — | en-investigacion | 1 | [→](2026-11-15-promo-improvisada-de-leon-slater-reto-abierto-tna-destination-x-2026.md) |
 | 2026-11-15 | Promo post-match: heels full gimmick | TNA / Destination X 2026 | promo post-match | WE | — | en-investigacion | 1 | [→](2026-11-15-promo-post-match-full-gimmick-mejor-que-indie-tna-destination-x-2026.md) |
 | 2026-11-14 | Reencuentro MCMG–Young Bucks; debutan los Kasper Brothers; FTR | AEW / Full Gear | segmento | WE | — | en-investigacion | 1 | [→](2026-11-14-mcmg-young-bucks-reencuentro-debut-kasper-brothers-ftr-aew-full-gear.md) |

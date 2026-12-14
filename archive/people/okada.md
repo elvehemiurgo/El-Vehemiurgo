@@ -225,6 +225,27 @@ Volcado: [`../../notebook/2026-11-11-s01-aew-dynamite-collision-fright-night-blo
 
 Volcado: [`../../notebook/2026-11-18-s01-aew-full-gear-2026.md`](../../notebook/2026-11-18-s01-aew-full-gear-2026.md)
 
+
+### Sesión 2026-12-14 s01 — AEW Dynamite 18/11/2026
+
+- AEW Dynamite, 18/11/2026, 00:45:39 — [Promo de Don Callis: el foco pasa a Kevin Knight](../segments/2026-11-18-don-callis-promo-kevin-knight-aew-dynamite.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md`](../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md)
+
+
+### Sesión 2026-12-14 s03 — AEW Dynamite 25/11/2026
+
+- AEW Dynamite, 25/11/2026, 00:49:49 — [The Family (Don Callis Family) vs Griff Garrison, Nick Comoroto y talento independiente — squash de Acción de Gracias](../matches/2026-11-25-the-family-thanksgiving-squash-aew-dynamite.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-14-s03-aew-dynamite-2026-11-25.md`](../../notebook/2026-12-14-s03-aew-dynamite-2026-11-25.md)
+
+
+### Sesión 2026-12-14 s07 — AEW Collision WIC 12/12/2026
+
+- AEW Collision: Winter Is Coming, 12/12/2026 (dictado como 11/12), 00:04:36 — [Darby Allin & Steven Borden vs Mark Davis & Okada](../matches/2026-12-12-darby-allin-y-steven-borden-vs-mark-davis-y-okada-aew-winter-is-coming-collision.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-14-s07-aew-collision-winter-is-coming-2026-12-12.md`](../../notebook/2026-12-14-s07-aew-collision-winter-is-coming-2026-12-12.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real completo, debut, cronología NJPW con títulos.

@@ -51,6 +51,13 @@ comentarios.
 
 Volcado: [`../../notebook/2026-11-11-s01-aew-dynamite-collision-fright-night-blood-and-guts.md`](../../notebook/2026-11-11-s01-aew-dynamite-collision-fright-night-blood-and-guts.md)
 
+
+### Sesión 2026-12-14 s01 — AEW Dynamite 18/11/2026
+
+- AEW Dynamite, 18/11/2026, 01:37:57 — [Queen Aminata (c) vs AZM vs Mina Shirakawa vs Maya World — AEW TBS Championship (four way)](../matches/2026-11-18-azm-vs-mina-shirakawa-vs-maya-world-vs-queen-aminata-tbs-title-aew-dynamite.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md`](../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real, trayectoria completa.

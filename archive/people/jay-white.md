@@ -243,6 +243,35 @@ Volcado: [`../../notebook/2026-11-12-s01-aew-dynamite-collision-111126.md`](../.
 
 Volcado: [`../../notebook/2026-11-18-s01-aew-full-gear-2026.md`](../../notebook/2026-11-18-s01-aew-full-gear-2026.md)
 
+
+### Sesión 2026-12-14 s01 — AEW Dynamite 18/11/2026
+
+- AEW Dynamite, 18/11/2026, 01:30:20 — [The Cut: entrada con Jay White y Mercedes Moné](../segments/2026-11-18-the-cut-entrada-jay-white-mercedes-aew-dynamite.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md`](../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md)
+
+
+### Sesión 2026-12-14 s02 — AEW Collision 21/11/2026
+
+- AEW Collision, 21/11/2026, 01:44:20 — [Jay White vs Ricochet — Continental Classic (Blue League)](../matches/2026-11-21-jay-white-vs-ricochet-aew-collision.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-14-s02-aew-collision-2026-11-21.md`](../../notebook/2026-12-14-s02-aew-collision-2026-11-21.md)
+
+
+### Sesión 2026-12-14 s03 — AEW Dynamite 25/11/2026
+
+- AEW Dynamite, 25/11/2026, 01:00:46 — [The Cut: entrada y promo de Jay White contra todos en el torneo](../segments/2026-11-25-the-cut-entrada-y-promo-de-jay-contra-todos-en-el-torneo-aew-dynamite.md) — **WE**.
+- AEW Dynamite, 25/11/2026, 01:05:56 — [Jay White vs Hangman Adam Page — Continental Classic (Blue League)](../matches/2026-11-25-jay-white-vs-hangman-adam-page-aew-dynamite.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-14-s03-aew-dynamite-2026-11-25.md`](../../notebook/2026-12-14-s03-aew-dynamite-2026-11-25.md)
+
+
+### Sesión 2026-12-14 s04 — AEW Dynamite & Collision 2/12/2026
+
+- AEW Dynamite & Collision, 2/12/2026, 00:52:41 — [Jay White vs Brody King](../matches/2026-12-02-jay-white-vs-brody-king-aew-dynamite-collision.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-14-s04-aew-dynamite-collision-2026-12-02.md`](../../notebook/2026-12-14-s04-aew-dynamite-collision-2026-12-02.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real, debut, trayectoria completa NJPW (Bullet Club,

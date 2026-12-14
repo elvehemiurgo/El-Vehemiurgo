@@ -186,6 +186,13 @@ vs Young Bucks esa misma noche corriendo con sillas al save. Piezas:
 - **Cambio de diagnóstico**: de *"verde"* (16/9 y 23/9) a *"no se cree el protagonismo"*. El problema que el Vehemiurgo ve ya no es el ring, es la confianza.
 - **Primera crítica del archivo al riesgo del proyecto**: el estilo suicida aplicado al rookie es *"un error [...] nada rentable"*.
 
+
+### Sesión 2026-12-14 s07 — AEW Collision WIC 12/12/2026
+
+- AEW Collision: Winter Is Coming, 12/12/2026 (dictado como 11/12), 00:04:36 — [Darby Allin & Steven Borden vs Mark Davis & Okada](../matches/2026-12-12-darby-allin-y-steven-borden-vs-mark-davis-y-okada-aew-winter-is-coming-collision.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-14-s07-aew-collision-winter-is-coming-2026-12-12.md`](../../notebook/2026-12-14-s07-aew-collision-winter-is-coming-2026-12-12.md)
+
 ## Pendientes / huecos
 
 - [ ] Fecha de nacimiento y nombre completo.

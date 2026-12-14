@@ -75,6 +75,13 @@ tags: [hangman-adam-page, the-elite, aew-founding, aew-world-champion-2021, cowb
 
 Volcado: [`../../notebook/2026-11-06-s01-aew-collision-grand-slam-france-dynamite-collision-octubre.md`](../../notebook/2026-11-06-s01-aew-collision-grand-slam-france-dynamite-collision-octubre.md)
 
+
+### Sesión 2026-12-14 s03 — AEW Dynamite 25/11/2026
+
+- AEW Dynamite, 25/11/2026, 01:05:56 — [Jay White vs Hangman Adam Page — Continental Classic (Blue League)](../matches/2026-11-25-jay-white-vs-hangman-adam-page-aew-dynamite.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-14-s03-aew-dynamite-2026-11-25.md`](../../notebook/2026-12-14-s03-aew-dynamite-2026-11-25.md)
+
 ## Pendientes
 
 - [ ] AEW World Champion vs Kenny Omega Full Gear 2021 —

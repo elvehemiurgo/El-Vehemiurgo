@@ -222,6 +222,20 @@ la irrupción de Christian Cage y Cope en el mismo segmento — ver
 
 Volcado: [`../../notebook/2026-11-19-s03-beyond-americanrana-2014.md`](../../notebook/2026-11-19-s03-beyond-americanrana-2014.md)
 
+
+### Sesión 2026-12-14 s01 — AEW Dynamite 18/11/2026
+
+- AEW Dynamite, 18/11/2026, 00:48:21 — [MCMG interrumpen a los Young Bucks](../segments/2026-11-18-mcmg-interrumpen-a-los-young-bucks-aew-dynamite.md) — **WE**.
+
+Volcado: [`../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md`](../../notebook/2026-12-14-s01-aew-dynamite-2026-11-18.md)
+
+
+### Sesión 2026-12-14 s04 — AEW Dynamite & Collision 2/12/2026
+
+- AEW Dynamite & Collision, 2/12/2026, 02:04:30 — [Promo de MCMG y Young Bucks en el mismo equipo](../segments/2026-12-02-mcmg-y-young-bucks-en-el-mismo-equipo-promo-aew-dynamite-collision.md) — **WE+**.
+
+Volcado: [`../../notebook/2026-12-14-s04-aew-dynamite-collision-2026-12-02.md`](../../notebook/2026-12-14-s04-aew-dynamite-collision-2026-12-02.md)
+
 ## Pendientes / huecos
 
 - [ ] Trayectoria detallada: PWG/ROH/NJPW reinos + AEW Tag

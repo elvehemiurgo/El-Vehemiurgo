@@ -60,6 +60,13 @@ Brody King (antes solo mención dentro del cluster de "freaks" que
 MJF generó) — y entra con triple clase directa. Ver
 [`../matches/2026-04-29-darby-allin-vs-brody-king-aew-dynamite.md`](../matches/2026-04-29-darby-allin-vs-brody-king-aew-dynamite.md).
 
+
+### Sesión 2026-12-14 s04 — AEW Dynamite & Collision 2/12/2026
+
+- AEW Dynamite & Collision, 2/12/2026, 00:52:41 — [Jay White vs Brody King](../matches/2026-12-02-jay-white-vs-brody-king-aew-dynamite-collision.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-14-s04-aew-dynamite-collision-2026-12-02.md`](../../notebook/2026-12-14-s04-aew-dynamite-collision-2026-12-02.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real, trayectoria, confirmar si es miembro de House

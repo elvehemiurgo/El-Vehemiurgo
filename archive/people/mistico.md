@@ -47,6 +47,13 @@ cuartos en Slaughterhouse.
 - [`../matches/2025-10-04-mistico-vs-ultimo-guerrero-opera-cup-mlw-slaughterhouse.md`](../matches/2025-10-04-mistico-vs-ultimo-guerrero-opera-cup-mlw-slaughterhouse.md) (ICC+)
 - [`../segments/2025-10-04-austin-aries-ataque-postmatch-mistico-mlw-slaughterhouse.md`](../segments/2025-10-04-austin-aries-ataque-postmatch-mistico-mlw-slaughterhouse.md) (WE+)
 
+
+### Sesión 2026-12-14 s04 — AEW Dynamite & Collision 2/12/2026
+
+- AEW Dynamite & Collision, 2/12/2026, 01:45:57 — [Kyle Fletcher vs Mark Davis vs Mistico — triple threat (rumbo a la lucha de escaleras)](../matches/2026-12-02-kyle-fletcher-vs-mark-davis-vs-mistico-aew-dynamite-collision.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-14-s04-aew-dynamite-collision-2026-12-02.md`](../../notebook/2026-12-14-s04-aew-dynamite-collision-2026-12-02.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real, trayectoria completa.

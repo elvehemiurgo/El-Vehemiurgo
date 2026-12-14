@@ -379,6 +379,13 @@ Volcado: [`../../notebook/2026-11-06-s02-aew-wrestledream-2026.md`](../../notebo
 
 Volcado: [`../../notebook/2026-11-11-s01-aew-dynamite-collision-fright-night-blood-and-guts.md`](../../notebook/2026-11-11-s01-aew-dynamite-collision-fright-night-blood-and-guts.md)
 
+
+### Sesión 2026-12-14 s07 — AEW Collision WIC 12/12/2026
+
+- AEW Collision: Winter Is Coming, 12/12/2026 (dictado como 11/12), 00:04:36 — [Darby Allin & Steven Borden vs Mark Davis & Okada](../matches/2026-12-12-darby-allin-y-steven-borden-vs-mark-davis-y-okada-aew-winter-is-coming-collision.md) — **ICC**.
+
+Volcado: [`../../notebook/2026-12-14-s07-aew-collision-winter-is-coming-2026-12-12.md`](../../notebook/2026-12-14-s07-aew-collision-winter-is-coming-2026-12-12.md)
+
 ## Pendientes / huecos
 
 - [ ] Nombre real, debut, trayectoria previa a AEW.
