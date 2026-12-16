@@ -126,6 +126,13 @@ Volcado: [`../../notebook/2026-11-27-s03-wwf-raw-2002-01-14.md`](../../notebook/
 
 Volcado: [`../../notebook/2026-12-04-s01-wwf-royal-rumble-2002-parte-1.md`](../../notebook/2026-12-04-s01-wwf-royal-rumble-2002-parte-1.md)
 
+
+### Sesión 2026-12-16 s01 — WCW Power Hour 30/1/1993
+
+- WCW Power Hour, 30/1/1993, 00:02:09 — [The Hollywood Blondes (Steve Austin & Brian Pillman) vs Marcus Bagwell & Brad Armstrong](../matches/1993-01-30-hollywood-blondes-vs-marcus-bagwell-y-brad-armstrong-wcw-power-hour.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-16-s01-wcw-power-hour-1993-01-30.md`](../../notebook/2026-12-16-s01-wcw-power-hour-1993-01-30.md)
+
 ## Pendientes
 
 - [ ] **WrestleMania XIII Submission Match 1997 vs Bret** —

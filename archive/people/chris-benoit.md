@@ -40,6 +40,13 @@ tags: [chris-benoit, wild-pegasus, pegasus-kid, stampede, njpw, super-j-cup-1994
 
 Declarado en la expansión del 2026-06-17 (*"Chris Benoit 31"*, luego #32), rama *"worker de oficio"*. El archivo lo usa como arquetipo técnico junto a Bret Hart, Goldberg, Elix Skipper y Adam Priest (doctrina The Righteous, s06) y lo ubica en el *"núcleo del oficio denso, contramodelo del acto friki"*. Siete piezas por mención (la era SmackDown 2002 con Angle/Guerrero/Edge/Mysterio; WrestleMania XX; MITB 2005). La ficha aplica la cláusula 1 de la ley s31 sin excepción: la obra entra al panteón; los hechos se registran; el CTE se registra como esfera de historia del oficio (condiciones laborales, salud), no como atenuante ni agravante — el archivo no adjudica.
 
+
+### Sesión 2026-12-16 s01 — WCW Power Hour 30/1/1993
+
+- WCW Power Hour, 30/1/1993, 00:08:30 — [Chris Benoit vs Brad Armstrong](../matches/1993-01-30-chris-benoit-vs-brad-armstrong-wcw-power-hour.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-16-s01-wcw-power-hour-1993-01-30.md`](../../notebook/2026-12-16-s01-wcw-power-hour-1993-01-30.md)
+
 ## Pendientes / huecos
 
 - [ ] IWGP Jr. 1990; fechas Stampede — sin snippet.

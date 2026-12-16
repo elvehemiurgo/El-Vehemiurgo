@@ -958,6 +958,9 @@ cada alta y con cada cambio de estado.
 | 2002-01-07 | Vince McMahon en el ring: intenta opacar el regreso de HHH y pone over su rivalidad con Ric Flair | WWF / Raw | segmento / promo | WE | — | en-investigacion | 1 | [→](2002-01-07-vince-en-el-ring-opaca-el-regreso-de-hhh-y-pone-over-su-rivalidad-con-flair-wwf-raw.md) |
 | 2002-01-07 | Y2J backstage: "que estúpido" | WWF / Raw | segmento backstage | WE | — | en-investigacion | 1 | [→](2002-01-07-y2j-backstage-que-estupido-wwf-raw.md) |
 | 2002-01-07 | Chris Jericho, campeón indiscutido: full heel, "The Living Legend" | WWF / Raw | segmento / promo | WE+ | — | en-investigacion | 1 | [→](2002-01-07-y2j-doble-campeon-full-heel-the-living-legend-wwf-raw.md) |
+| 1993-01-30 | Intro del Power Hour | WCW / Power Hour | intro | WE+ | — | en-investigacion | 1 | [→](1993-01-30-intro-del-power-hour-wcw-power-hour.md) |
+| 1993-01-30 | Segmento de la película "Castle of Fear" de Vader | WCW / Power Hour | segmento / película | WE | — | en-investigacion | 1 | [→](1993-01-30-segmento-de-la-pelicula-castle-of-fear-de-vader-wcw-power-hour.md) |
+| 1993-01-30 | Video package de 2 Cold Scorpio | WCW / Power Hour | video package | WE | — | en-investigacion | 1 | [→](1993-01-30-video-package-de-2-cold-scorpio-wcw-power-hour.md) |
 
 ---
 

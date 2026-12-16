@@ -1025,6 +1025,10 @@ con cada cambio de estado.
 | 1995-04-01 | Bret Hart vs Owen Hart — WWF Raw pre-WrestleMania XI | WWF / Raw | — | — | en-investigacion | 1 | [→](1995-bret-hart-vs-owen-hart-wwf-raw-pre-wmxi.md) |
 | 1994-03-20 | Owen Hart vs Bret Hart | WWF / WrestleMania X | — | — | en-investigacion | 1 | [→](1994-03-20-owen-hart-vs-bret-hart-wrestlemania-x.md) |
 | 1994-01-01 | Bret Hart vs Owen Hart — No Holds Barred (Coliseum Video Exclusive) | WWF / WWF Coliseum Video Exclusive (dark match) | — | — | en-investigacion | 1 | [→](1994-bret-hart-vs-owen-hart-coliseum-video-no-holds-barred.md) |
+| 1993-01-30 | Barry Windham vs Dave Hart | WCW / Power Hour | PW·FS·WE | ICC | en-investigacion | 1 | [→](1993-01-30-barry-windham-vs-dave-hart-wcw-power-hour.md) |
+| 1993-01-30 | Chris Benoit vs Brad Armstrong | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-01-30-chris-benoit-vs-brad-armstrong-wcw-power-hour.md) |
+| 1993-01-30 | The Hollywood Blondes (Steve Austin & Brian Pillman) vs Marcus Bagwell & Brad Armstrong | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-01-30-hollywood-blondes-vs-marcus-bagwell-y-brad-armstrong-wcw-power-hour.md) |
+| 1993-01-30 | Paul Orndorff vs Cactus Jack | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-01-30-paul-orndorff-vs-cactus-jack-wcw-power-hour.md) |
 | 1992-10-26 | Bret 'The Hitman' Hart vs The Mountie | WWF / WWF TV taping (*Survivor Series Showdown*) — dark match | — | — | en-investigacion | 1 | [→](1992-10-26-bret-hart-vs-the-mountie-wwf.md) |
 | 1992-01-01 | Negro Casas vs Ultimo Dragon | WAR (Wrestle Association R) / WAR tour 1992 | — | — | en-investigacion | 1 | [→](1992-negro-casas-vs-ultimo-dragon-war.md) |
 | 1984-06-09 | Greg 'The Hammer' Valentine vs Salvatore Bellomo | WWF (territorial era) / WWF house show / TV taping Capital Center | — | — | en-investigacion | 1 | [→](1984-06-09-greg-valentine-vs-salvatore-bellomo-capital-center.md) |
