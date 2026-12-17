@@ -133,6 +133,13 @@ Volcado: [`../../notebook/2026-12-04-s01-wwf-royal-rumble-2002-parte-1.md`](../.
 
 Volcado: [`../../notebook/2026-12-16-s01-wcw-power-hour-1993-01-30.md`](../../notebook/2026-12-16-s01-wcw-power-hour-1993-01-30.md)
 
+
+### Sesión 2026-12-17 s01 — WCW Power Hour 6/2/1993
+
+- WCW Power Hour, 6/2/1993, 00:52:49 — [Steve Austin & Brian Pillman vs Z-Man (Tom Zenk) & Johnny Gunn](../matches/1993-02-06-austin-y-pillman-vs-z-man-y-johnny-gunn-wcw-power-hour.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-17-s01-wcw-power-hour-1993-02-06.md`](../../notebook/2026-12-17-s01-wcw-power-hour-1993-02-06.md)
+
 ## Pendientes
 
 - [ ] **WrestleMania XIII Submission Match 1997 vs Bret** —

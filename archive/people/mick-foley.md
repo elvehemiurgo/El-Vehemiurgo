@@ -98,6 +98,13 @@ Volcado: [`../../notebook/2026-11-06-s01-aew-collision-grand-slam-france-dynamit
 
 Volcado: [`../../notebook/2026-12-16-s01-wcw-power-hour-1993-01-30.md`](../../notebook/2026-12-16-s01-wcw-power-hour-1993-01-30.md)
 
+
+### Sesión 2026-12-17 s01 — WCW Power Hour 6/2/1993
+
+- WCW Power Hour, 6/2/1993, 00:24:40 — [Cactus Jack vs John Peterson](../matches/1993-02-06-cactus-jack-vs-john-peterson-wcw-power-hour.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-17-s01-wcw-power-hour-1993-02-06.md`](../../notebook/2026-12-17-s01-wcw-power-hour-1993-02-06.md)
+
 ## Pendientes / huecos
 
 - [ ] Trayectoria histórica completa (WWF/WCW/ECW hardcore era) —

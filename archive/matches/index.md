@@ -1025,6 +1025,12 @@ con cada cambio de estado.
 | 1995-04-01 | Bret Hart vs Owen Hart — WWF Raw pre-WrestleMania XI | WWF / Raw | — | — | en-investigacion | 1 | [→](1995-bret-hart-vs-owen-hart-wwf-raw-pre-wmxi.md) |
 | 1994-03-20 | Owen Hart vs Bret Hart | WWF / WrestleMania X | — | — | en-investigacion | 1 | [→](1994-03-20-owen-hart-vs-bret-hart-wrestlemania-x.md) |
 | 1994-01-01 | Bret Hart vs Owen Hart — No Holds Barred (Coliseum Video Exclusive) | WWF / WWF Coliseum Video Exclusive (dark match) | — | — | en-investigacion | 1 | [→](1994-bret-hart-vs-owen-hart-coliseum-video-no-holds-barred.md) |
+| 1993-02-06 | Steve Austin & Brian Pillman vs Z-Man (Tom Zenk) & Johnny Gunn | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-02-06-austin-y-pillman-vs-z-man-y-johnny-gunn-wcw-power-hour.md) |
+| 1993-02-06 | Barry Windham vs Brad Armstrong | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-02-06-barry-windham-vs-brad-armstrong-wcw-power-hour.md) |
+| 1993-02-06 | Cactus Jack vs John Peterson | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-02-06-cactus-jack-vs-john-peterson-wcw-power-hour.md) |
+| 1993-02-06 | Dustin Rhodes & Sting vs Vader & Barry Windham | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-02-06-dustin-rhodes-y-sting-vs-vader-y-barry-windham-wcw-power-hour.md) |
+| 1993-02-06 | Paul Orndorff (Mr. Wonderful) vs Marcus Bagwell | WCW / Power Hour | PW·FS·WE | ICC | en-investigacion | 1 | [→](1993-02-06-paul-orndorff-vs-marcus-bagwell-wcw-power-hour.md) |
+| 1993-02-06 | Vinnie Vegas (Kevin Nash) vs Chris Sullivan | WCW / Power Hour | PW·FS·WE | ICC | en-investigacion | 1 | [→](1993-02-06-vinnie-vegas-vs-chris-sullivan-wcw-power-hour.md) |
 | 1993-01-30 | Barry Windham vs Dave Hart | WCW / Power Hour | PW·FS·WE | ICC | en-investigacion | 1 | [→](1993-01-30-barry-windham-vs-dave-hart-wcw-power-hour.md) |
 | 1993-01-30 | Chris Benoit vs Brad Armstrong | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-01-30-chris-benoit-vs-brad-armstrong-wcw-power-hour.md) |
 | 1993-01-30 | The Hollywood Blondes (Steve Austin & Brian Pillman) vs Marcus Bagwell & Brad Armstrong | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-01-30-hollywood-blondes-vs-marcus-bagwell-y-brad-armstrong-wcw-power-hour.md) |

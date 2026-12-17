@@ -113,6 +113,14 @@ Volcado: [`../../notebook/2026-11-26-s03-tna-impact-2006-03-04.md`](../../notebo
 
 Volcado: [`../../notebook/2026-11-26-s05-tna-destination-x-2006.md`](../../notebook/2026-11-26-s05-tna-destination-x-2006.md)
 
+
+### Sesión 2026-12-17 s01 — WCW Power Hour 6/2/1993
+
+- WCW Power Hour, 6/2/1993, 00:32:02 — [Dustin Rhodes & Sting vs Vader & Barry Windham](../matches/1993-02-06-dustin-rhodes-y-sting-vs-vader-y-barry-windham-wcw-power-hour.md) — **ICC+**.
+- WCW Power Hour, 6/2/1993, 00:50:31 — [Sting vs Vader: promo video de SuperBrawl](../segments/1993-02-06-sting-vs-vader-superbrawl-promo-video-wcw-power-hour.md) — **sin clase**.
+
+Volcado: [`../../notebook/2026-12-17-s01-wcw-power-hour-1993-02-06.md`](../../notebook/2026-12-17-s01-wcw-power-hour-1993-02-06.md)
+
 ## Pendientes / huecos
 
 - [ ] Ficha completa de trayectoria (NWA/WCW, TNA 2003-2014, WWE 2014-2015, AEW 2020-2024) — esta ficha nace del corpus TNA 2013.
