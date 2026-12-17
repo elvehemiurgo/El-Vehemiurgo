@@ -47,6 +47,13 @@ Declarado en la expansión del 2026-06-17 (*"Chris Benoit 31"*, luego #32), rama
 
 Volcado: [`../../notebook/2026-12-16-s01-wcw-power-hour-1993-01-30.md`](../../notebook/2026-12-16-s01-wcw-power-hour-1993-01-30.md)
 
+
+### Sesión 2026-12-17 s03 — WCW Power Hour 20/2/1993
+
+- WCW Power Hour, 20/2/1993, 00:01:07 — [Chris Benoit vs Joey Maggs](../matches/1993-02-20-chris-benoit-vs-joey-maggs-wcw-power-hour.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-17-s03-wcw-power-hour-1993-02-20.md`](../../notebook/2026-12-17-s03-wcw-power-hour-1993-02-20.md)
+
 ## Pendientes / huecos
 
 - [ ] IWGP Jr. 1990; fechas Stampede — sin snippet.

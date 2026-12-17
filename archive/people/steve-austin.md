@@ -140,6 +140,13 @@ Volcado: [`../../notebook/2026-12-16-s01-wcw-power-hour-1993-01-30.md`](../../no
 
 Volcado: [`../../notebook/2026-12-17-s01-wcw-power-hour-1993-02-06.md`](../../notebook/2026-12-17-s01-wcw-power-hour-1993-02-06.md)
 
+
+### Sesión 2026-12-17 s03 — WCW Power Hour 20/2/1993
+
+- WCW Power Hour, 20/2/1993, 00:50:29 — [Steve Austin & Brian Pillman vs Ricky Steamboat & Shane Douglas — sin títulos](../matches/1993-02-20-austin-y-pillman-vs-steamboat-y-douglas-non-title-wcw-power-hour.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-17-s03-wcw-power-hour-1993-02-20.md`](../../notebook/2026-12-17-s03-wcw-power-hour-1993-02-20.md)
+
 ## Pendientes
 
 - [ ] **WrestleMania XIII Submission Match 1997 vs Bret** —

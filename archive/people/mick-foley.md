@@ -105,6 +105,13 @@ Volcado: [`../../notebook/2026-12-16-s01-wcw-power-hour-1993-01-30.md`](../../no
 
 Volcado: [`../../notebook/2026-12-17-s01-wcw-power-hour-1993-02-06.md`](../../notebook/2026-12-17-s01-wcw-power-hour-1993-02-06.md)
 
+
+### Sesión 2026-12-17 s03 — WCW Power Hour 20/2/1993
+
+- WCW Power Hour, 20/2/1993, 00:28:24 — [Paul Orndorff & Barry Windham vs Dustin Rhodes & Cactus Jack](../matches/1993-02-20-orndorff-y-windham-vs-dustin-rhodes-y-cactus-jack-wcw-power-hour.md) — **ICC+**.
+
+Volcado: [`../../notebook/2026-12-17-s03-wcw-power-hour-1993-02-20.md`](../../notebook/2026-12-17-s03-wcw-power-hour-1993-02-20.md)
+
 ## Pendientes / huecos
 
 - [ ] Trayectoria histórica completa (WWF/WCW/ECW hardcore era) —

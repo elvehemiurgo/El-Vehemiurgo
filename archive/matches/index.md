@@ -1025,6 +1025,17 @@ con cada cambio de estado.
 | 1995-04-01 | Bret Hart vs Owen Hart — WWF Raw pre-WrestleMania XI | WWF / Raw | — | — | en-investigacion | 1 | [→](1995-bret-hart-vs-owen-hart-wwf-raw-pre-wmxi.md) |
 | 1994-03-20 | Owen Hart vs Bret Hart | WWF / WrestleMania X | — | — | en-investigacion | 1 | [→](1994-03-20-owen-hart-vs-bret-hart-wrestlemania-x.md) |
 | 1994-01-01 | Bret Hart vs Owen Hart — No Holds Barred (Coliseum Video Exclusive) | WWF / WWF Coliseum Video Exclusive (dark match) | — | — | en-investigacion | 1 | [→](1994-bret-hart-vs-owen-hart-coliseum-video-no-holds-barred.md) |
+| 1993-02-20 | Steve Austin & Brian Pillman vs Ricky Steamboat & Shane Douglas — sin títulos | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-02-20-austin-y-pillman-vs-steamboat-y-douglas-non-title-wcw-power-hour.md) |
+| 1993-02-20 | Brian Pillman vs Marcus Bagwell | WCW / Power Hour | PW·FS·WE | ICC | en-investigacion | 1 | [→](1993-02-20-brian-pillman-vs-marcus-bagwell-wcw-power-hour.md) |
+| 1993-02-20 | Chris Benoit vs Joey Maggs | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-02-20-chris-benoit-vs-joey-maggs-wcw-power-hour.md) |
+| 1993-02-20 | Paul Orndorff & Barry Windham vs Dustin Rhodes & Cactus Jack | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-02-20-orndorff-y-windham-vs-dustin-rhodes-y-cactus-jack-wcw-power-hour.md) |
+| 1993-02-20 | Paul Orndorff vs 2 Cold Scorpio | WCW / Power Hour | PW·FS·WE | ICC | en-investigacion | 1 | [→](1993-02-20-paul-orndorff-vs-2-cold-scorpio-wcw-power-hour.md) |
+| 1993-02-20 | Big Van Vader — squash | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-02-20-vader-squash-wcw-power-hour.md) |
+| 1993-02-13 | Paul Orndorff vs Z-Man (Tom Zenk) | WCW / Power Hour | WE | — | en-investigacion | 1 | [→](1993-02-13-paul-orndorff-vs-z-man-wcw-power-hour.md) |
+| 1993-02-13 | The Rock 'n' Roll Express (Ricky Morton & Robert Gibson) vs los chicos de Jim Cornette | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-02-13-rock-n-roll-express-vs-los-chicos-de-cornette-wcw-power-hour.md) |
+| 1993-02-13 | Scotty Flamingo (Raven) vs Johnny B. Badd (Marc Mero) | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-02-13-scotty-flamingo-raven-vs-johnny-b-badd-wcw-power-hour.md) |
+| 1993-02-13 | The Two Tall Texans vs Ricky Steamboat & Shane Douglas | WCW / Power Hour | PW·FS·WE | ICC | en-investigacion | 1 | [→](1993-02-13-two-tall-texans-vs-steamboat-y-shane-douglas-wcw-power-hour.md) |
+| 1993-02-13 | Vinnie Vegas (Kevin Nash) — squash | WCW / Power Hour | WE | — | en-investigacion | 1 | [→](1993-02-13-vinnie-vegas-squash-wcw-power-hour.md) |
 | 1993-02-06 | Steve Austin & Brian Pillman vs Z-Man (Tom Zenk) & Johnny Gunn | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-02-06-austin-y-pillman-vs-z-man-y-johnny-gunn-wcw-power-hour.md) |
 | 1993-02-06 | Barry Windham vs Brad Armstrong | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-02-06-barry-windham-vs-brad-armstrong-wcw-power-hour.md) |
 | 1993-02-06 | Cactus Jack vs John Peterson | WCW / Power Hour | PW·FS·WE+ | ICC+ | en-investigacion | 1 | [→](1993-02-06-cactus-jack-vs-john-peterson-wcw-power-hour.md) |
